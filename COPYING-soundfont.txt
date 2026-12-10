@@ -1,0 +1,6 @@
+Upstream-Name: TimGM6mb (timgm6mb)
+Source: https://github.com/musescore/musescore-old/commit/90c33ef9d87b3f5ff92efd3b07d89eb455fb1fef
+Debian source package: https://packages.debian.org/source/stable/timgm6mb
+Copyright: 2004 Tim Brechbill; 2010 David Bolton
+License: GNU General Public License version 2 (see GPL-2.txt).
+The upstream soundfont is free software distributed WITHOUT ANY WARRANTY. The app embeds generated single-note samples, not recordings averaged from elite performers. Upstream source is available via the Debian source package above.
