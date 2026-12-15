@@ -1,0 +1,56 @@
+{
+  "ピッコロ": {
+    "path": "audio/recordings/piccolo_G4_sustain1.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Piccolo/Sus/piccolo_G4_sustain1.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "6bdc2e38e2b5982fa5a9a05dc7d8ad5d6a7e0617a1fe4f23df571400757a5a95"
+  },
+  "フルート": {
+    "path": "audio/recordings/LDFlute_susNV_A3_v3_1.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v3_1.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "8a24758e25e1b6036fc8ca55cdff129d18d70b0719cdb63f6eb6dc756b41cfc7"
+  },
+  "クラリネット": {
+    "path": "audio/recordings/DCClar_susLong_A#2_v2_rr1_sum.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Clarinet/susLong/DCClar_susLong_A%232_v2_rr1_sum.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "82be872b7915c833e06910846e3398b55591f69bfe6474c39dd4051742db2700"
+  },
+  "オーボエ": {
+    "path": "audio/recordings/Oboe_Sus_D3_v3_Main.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Oboe/Sus/Oboe_Sus_D3_v3_Main.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "8016596d214a18c814bd19e9c9c61a4e902f6d067ddeeeaa7b5e4e2ff2238a7c"
+  },
+  "バスーン": {
+    "path": "audio/recordings/PSBassoon_A3_v2_1.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Bassoon/sus/PSBassoon_A3_v2_1.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "f3d5c76d885236a006ef184bae4ba9f3d94cadbcf40fb157964349a8db6eedc8"
+  },
+  "トランペット": {
+    "path": "audio/recordings/Sum_SHTrumpet_sus_A#3_v3_rr1.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/sus/Sum_SHTrumpet_sus_A%233_v3_rr1.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "c931621fae92e22cc73ee43924c0d30ee629764bb37c30cc427b59411198461d"
+  },
+  "ホルン": {
+    "path": "audio/recordings/MOHorn_sus_A2_v2_1.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/F%20Horn/sus/MOHorn_sus_A2_v2_1.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "8fab29daee8570e8a272b373e7ad906bbe6b4845c1994897e45112e71233c708"
+  },
+  "トロンボーン": {
+    "path": "audio/recordings/tenortbn_sus_C3_v2_1.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tenor%20Trombone/sus/tenortbn_sus_C3_v2_1.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "6858987188e6e87a24ea6b37d0f3c07921e8f891adafbdbd2c72bb8f7241e8ab"
+  },
+  "チューバ": {
+    "path": "audio/recordings/Tuba3_sus_D2_v2_rr1_Mid.wav",
+    "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tuba/sus/Tuba3_sus_D2_v2_rr1_Mid.wav",
+    "credit": "Versilian Studios / VSCO 2 CE · CC0",
+    "sha256": "005cd575e2d12b54a5a8f305b859cb6ae89cdbc010027b32fa0091aad39fffab"
+  }
+}
