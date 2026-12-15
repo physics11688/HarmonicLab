@@ -31,7 +31,7 @@
 <details class="student-detail" id="shapeDetails"><summary>もっと細かく調整する</summary><p class="simpleHint">オレンジの点で包絡線の補正量を変える。中央が元の音。</p><div class="row between"><span class="mini">上：強く　下：弱く</span><button class="smallbtn" id="resetEnv">曲線を戻す</button></div><canvas id="env" aria-label="包絡線補正曲線"></canvas><div class="grid" id="envSliders" style="margin-top:10px"></div><details class="student-detail"><summary>32倍音の個別調整</summary><div class="grid" id="controls"></div></details></details></section>
 <section><h2>どんな音になる？</h2><div class="tabrow" role="group" aria-label="実験の種類"><button data-mode="edit" aria-pressed="true">音色づくり</button><button data-mode="stack" aria-pressed="false">倍音を重ねる</button><button data-mode="compare" aria-pressed="false">聴き比べ</button></div>
 <div class="modepanel" id="mode-edit"><p class="panel-intro">まずは「もとの音」。次に気になる実験を一つ選ぼう。</p><div class="experiment" id="experiments"><button data-exp="dark">高い倍音を減らす<span>どんな響きになる？</span></button><button data-exp="bright">高い倍音を増やす<span>明るさは変わる？</span></button><button data-exp="mid">中くらいを増やす<span>音の表情は？</span></button><button data-exp="odd">奇数番を残す<span>1・3・5・7…</span></button><button data-exp="even">偶数番を残す<span>音の高さは？</span></button><button data-exp="fund">基音だけに近づける<span>楽器らしさは？</span></button></div><div class="lesson" aria-live="polite"><p id="challenge">音の変化を、先に予想してから聴いてみよう。</p></div><h3 style="margin-top:14px">自由にバランスを変える</h3><div class="bands-new" id="bands"></div></div>
-<div class="modepanel" id="mode-stack" hidden><h3>音はどうやってできる？</h3><p>基音だけの音から、倍音を一つずつ足して、楽器らしさが戻るか聴いてみよう。</p><div class="stack-card"><div class="row between"><span>残す倍音</span><strong id="stackCount">1 / 32</strong></div><div class="progressline"><div id="stackProgress" style="width:3.125%"></div></div><input id="stackSlider" aria-label="残す倍音の数" type="range" min="1" max="32" value="1"><div class="row"><button id="stackMinus">− 1つ減らす</button><button id="stackPlus">＋ 1つ足す</button></div><label class="row mini" style="margin:10px 0"><input type="checkbox" id="pureStack"> 倍音を直接合成する</label><label class="row mini">合成方式 <select id="stackEngine"><option value="dynamic">時変倍音・位相保持</option><option value="fixed">固定倍音比（従来）</option><option value="residual">STFT＋残差</option><option value="sms">正弦波モデル（SMS試作）</option><option value="smsResidual">正弦波モデル＋残差</option></select></label><button id="stackPlay" class="primary" style="width:100%;margin-top:8px">▶ 重ねた音を聴く</button></div><div class="lesson">何番目まで加えると、自分の楽器だと分かる？ 元の音とも聴き比べてみよう。</div><p class="mini">時変方式は録音の複素スペクトルを帯域分離して再合成します。固定方式と聴き比べてみよう。高すぎて録音に含められない倍音は灰色で表示されるよ。</p></div>
+<div class="modepanel" id="mode-stack" hidden><h3>音はどうやってできる？</h3><p>基音だけの音から、倍音を一つずつ足して、楽器らしさが戻るか聴いてみよう。</p><div class="stack-card"><div class="row between"><span>残す倍音</span><strong id="stackCount">1 / 32</strong></div><div class="progressline"><div id="stackProgress" style="width:3.125%"></div></div><input id="stackSlider" aria-label="残す倍音の数" type="range" min="1" max="32" value="1"><div class="row"><button id="stackMinus">− 1つ減らす</button><button id="stackPlus">＋ 1つ足す</button></div><label class="row mini" style="margin:10px 0"><input type="checkbox" id="pureStack"> 倍音を直接合成する</label><label class="row mini">合成方式 <select id="stackEngine"><option value="dynamic">時変倍音・位相保持</option><option value="fixed">固定倍音比（従来）</option><option value="residual">STFT＋残差</option><option value="sms">正弦波モデル（SMS試作）</option><option value="smsResidual">正弦波モデル＋残差</option><option value="pulse">周期波形合成（実験）</option></select></label><button id="stackPlay" class="primary" style="width:100%;margin-top:8px">▶ 重ねた音を聴く</button></div><div class="lesson">何番目まで加えると、自分の楽器だと分かる？ 元の音とも聴き比べてみよう。</div><p class="mini">時変方式は録音の複素スペクトルを帯域分離して再合成します。固定方式と聴き比べてみよう。高すぎて録音に含められない倍音は灰色で表示されるよ。</p></div>
 <div class="modepanel" id="mode-compare" hidden><h3>違う楽器の音を比べる</h3><p>今の楽器を「A」に保存してから、上で別の楽器を選ぼう。</p><div class="compare-card"><div class="row between"><strong id="refName">A：まだ保存していません</strong><button id="pinRef" class="smallbtn">今の楽器をAに</button></div><div id="refPitch" class="mini">元の録音と倍音の形を記憶します。</div><div class="row"><button id="refPlay" disabled>▶ Aの音</button><button id="curPlay" disabled>▶ 今の音</button></div><button id="clearRef" class="smallbtn" style="margin-top:8px" disabled>比較を解除</button></div><div class="lesson">音の高さや強弱が違う録音もあるよ。グラフの山の位置や、音色の違いを探してみよう。</div><h3 style="margin-top:16px">耳だけで当ててみる</h3><p>高い倍音を増やした音か、減らした音か。グラフを見ずに当ててみよう。</p><button id="quizPlay" class="primary" style="width:100%" disabled>▶ 問題の音</button><div class="quizopts" style="margin-top:8px"><button data-answer="bright" disabled>増やした</button><button data-answer="dark" disabled>減らした</button></div><div id="quizResult" class="quiz-result" aria-live="polite"></div></div>
 </section></div>
 <details class="panel"><summary>発見ノート</summary><p>どの音がどう変わった？ 自分の言葉で書いてみよう。</p><textarea id="notes" class="notesbox" aria-label="発見ノート" rows="3" placeholder="例：高い倍音を減らすと…"></textarea><div class="row"><button id="saveNote">ノートを保存</button><button id="export" disabled>音を保存（WAV）</button><span class="muted" id="noteSaved"></span></div></details>
@@ -457,6 +457,35 @@ $('stackSlider').oninput=e=>{stackN=Number(e.target.value);applyStack()};$('stac
  }
  return {all,selected,w};
 }
+
+// Experimental recording-derived pulse table: harmonic projection of each local cycle.
+// Not the trained libdamp model. Frame interpolation retains measured onset variation.
+function pulseFrame(x,rate,f,center,size,keep){
+ const count=Math.min(keep,Math.floor((rate/2-1)/f)), period=rate/f, bins=256;
+ const table=new Float64Array(bins), out=new Float64Array(size), w=new Float64Array(size);
+ const cycles=Math.max(1,Math.min(4,Math.floor(size/period)));
+ for(let j=0;j<bins;j++){
+   let sum=0,weight=0;
+   for(let c=0;c<cycles;c++){
+     let p=center+(c-Math.floor(cycles/2)+j/bins)*period, i=Math.floor(p), t=p-i;
+     if(i>=0&&i+1<x.length){sum+=x[i]*(1-t)+x[i+1]*t;weight++}
+   }
+   table[j]=weight?sum/weight:0;
+ }
+ const a=new Float64Array(count+1),b=new Float64Array(count+1);
+ for(let h=1;h<=count;h++)for(let j=0;j<bins;j++){
+   const q=2*Math.PI*h*j/bins;a[h]+=2*table[j]*Math.cos(q)/bins;b[h]+=2*table[j]*Math.sin(q)/bins;
+ }
+ const filtered=new Float64Array(bins);
+ for(let j=0;j<bins;j++)for(let h=1;h<=count;h++){let q=2*Math.PI*h*j/bins;filtered[j]+=a[h]*Math.cos(q)+b[h]*Math.sin(q)}
+ for(let i=0;i<size;i++){
+   let p=((i-size/2)/period*bins%bins+bins)%bins,j=Math.floor(p),t=p-j;
+   out[i]=filtered[j]*(1-t)+filtered[(j+1)%bins]*t;
+   w[i]=.5-.5*Math.cos(2*Math.PI*(i+.5)/size);
+ }
+ return {selected:out,w};
+}
+
 function playPure(){
 if(!model)return;stop();stopNative();unlockTap();const m=model, n=stackN, mode=$('stackEngine').value, ticket=++playTicket, rate=sr, originalData=data;
 if(mode==='fixed'){let count=Math.min(n,Math.floor(22049/baseF)),a=Array.from({length:count},(_,i)=>dbamp(orig[i]));nativeTones(Array.from({length:count},(_,i)=>baseF*(i+1)),1.4,'固定倍音比',false,a);return}
@@ -465,6 +494,11 @@ let out=new Float64Array(originalData.length),norm=new Float64Array(out.length),
 for(let k=0;k<m.frames.length;k++){
 if(ticket!==playTicket||model!==m)return;
 let fr=m.frames[k];
+if(mode==='pulse'){
+const a=pulseFrame(originalData,rate,fr.f,fr.start+size/2,size,n);
+for(let i=0;i<size;i++){let p=fr.start+i;if(p>=0&&p<out.length){out[p]+=a.w[i]*a.selected[i];norm[p]+=a.w[i]}}
+if(k%4===0)await tick();continue;
+}
 if(mode==='sms'||mode==='smsResidual'){
 const a=smsFrame(originalData,rate,fr.f,fr.start+size/2,size,n);
 for(let i=0;i<size;i++){let p=fr.start+i;if(p>=0&&p<out.length){out[p]+=a.w[i]*(a.selected[i]+(mode==='smsResidual'?originalData[p]-a.all[i]:0));norm[p]+=a.w[i]}}
@@ -481,7 +515,7 @@ for(let i=0;i<size;i++){let p=fr.start+i;if(p>=0&&p<out.length){out[p]+=re[i]*wi
 if(k%12===0)await tick();
 }
 if(ticket!==playTicket||model!==m)return;
-const x=Float32Array.from(out,(a,i)=>a/Math.max(norm[i],1e-12));nativePCM(x,rate,({residual:'STFT＋残差',sms:'正弦波モデル',smsResidual:'正弦波モデル＋残差'})[mode]||'時変倍音・位相保持',true);
+const x=Float32Array.from(out,(a,i)=>a/Math.max(norm[i],1e-12));nativePCM(x,rate,({pulse:'周期波形合成（実験）',residual:'STFT＋残差',sms:'正弦波モデル',smsResidual:'正弦波モデル＋残差'})[mode]||'時変倍音・位相保持',true);
 }catch(e){if(ticket===playTicket)status('合成エラー: '+e.message)}})();
 }
 $('stackEngine').onchange=()=>{if(model&&$('pureStack').checked)playPure()};
