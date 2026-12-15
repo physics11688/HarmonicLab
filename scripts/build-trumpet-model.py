@@ -30,10 +30,10 @@ for note in ['C3','D#3','G3','A#3','D4','F4','A4','C5']:
     lag=next(j for j in peaks if ac[j]>=best*.91)
     lag+=.5*(ac[lag-1]-ac[lag+1])/(ac[lag-1]-2*ac[lag]+ac[lag+1])
     f0=rate/lag
-    # Check filename octave convention against measured note class only.
+    # Source labels use C3 near 261.6 Hz in these recordings; check absolute pitch as well as note class.
     semis={'C':0,'D':2,'D#':3,'F':5,'G':7,'A':9,'A#':10}
     midi=69+12*np.log2(f0/440)
-    assert abs((midi-semis[note[:-1]]+6)%12-6)<.85,(name,f0)
+    assert abs(midi-(12*(int(note[-1])+2)+semis[note[:-1]]))<.85,(name,f0)
     first,last=int(active[0]),int(active[-1])
     # Include measured attack/release; normalized time grid, 64 frames.
     rows=[]
