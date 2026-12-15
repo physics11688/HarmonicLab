@@ -1,0 +1,41 @@
+name: Separate embedded local audio
+on:
+  push:
+    branches: [dev-synthesis]
+    paths:
+      - '.github/workflows/separate-audio.yml'
+      - 'scripts/separate-audio.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: separate-audio-dev
+  cancel-in-progress: false
+jobs:
+  migrate:
+    if: github.ref == 'refs/heads/dev-synthesis'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev-synthesis
+      - run: python3 scripts/separate-audio.py
+      - name: Check JavaScript syntax
+        run: |
+          python3 - <<'PY'
+          import re, pathlib, subprocess, tempfile
+          html=pathlib.Path('index.html').read_text()
+          for code in re.findall(r'<script\b[^>]*>(.*?)</script>',html,re.S|re.I):
+              with tempfile.NamedTemporaryFile(suffix='.js',mode='w') as f:
+                  f.write(code);f.flush()
+                  subprocess.run(['node','--check',f.name],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+          print('Script syntax OK')
+          PY
+      - name: Commit migration
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html audio/local
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Separate local WAV assets from HTML"
+          git push origin HEAD:dev-synthesis
