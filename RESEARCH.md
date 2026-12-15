@@ -68,3 +68,9 @@
 - 実演録音を初期選択に変更。既存方式は保持。新方式は時変STFTの複素位相と音高変動を保持し、滑らかな倍音マスクと正のスペクトルフラックスに応じた残差を加える独自実装。Pulsetable/SMS完全移植ではない。
 - 参考: https://mtg.upf.edu/node/251 ; https://www.mdpi.com/2076-3417/6/5/127 ; https://www.audiolabs-erlangen.de/resources/MIR/2026_DittmarSBM_PulsetableSynthesis_DAFx
 - Actionsで録音形式、JS構文、マスク境界と倍音中心の分離を検証。聴覚・実機・実録音の再合成評価は未確認。main未統合。
+
+
+## 7.0 DEV: 定常部の倍音安定化
+- Acquilino et al., ISMIR 2023, pp.684–691, Fig.5: https://archives.ismir.net/ismir2023/paper/000081.pdf 。高評価音のスペクトルピークが時間的に安定していたとの観察。透明感や合成音改善の因果関係は未実証。
+- 独自実験: 定常部の倍音振幅/包絡比、相対位相、音高比を7フレーム近傍で平滑化し、発音・減衰部は保持。残差雑音の混合量も調整。0%は旧方式。専門家評価データによる学習は未実施。
+- 本体の実演合成モードに安定化スライダーを追加。数値・ブラウザ試験を設定。聴覚評価は未実施。
