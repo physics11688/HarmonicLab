@@ -1,0 +1,438 @@
+{
+  "upstream": "Edinburgh-Acoustics-and-Audio-Group/ness@14c7b47e4cb32eda09bc75ad938cff90d5ff245b",
+  "cases": [
+    {
+      "id": "ness-example-f300-p3000",
+      "geometry": "ness-example",
+      "lip_hz": 300,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 40.63786191122401,
+        "hz": 355.55555555555554,
+        "correlation": 0.9936110796377124,
+        "centroid": 763.0704288635,
+        "high_band_fraction": 0.009104190595369275
+      }
+    },
+    {
+      "id": "ness-example-f300-p6000",
+      "geometry": "ness-example",
+      "lip_hz": 300,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 75.29317759134834,
+        "hz": 355.55555555555554,
+        "correlation": 0.9968613221971092,
+        "centroid": 761.0083599656696,
+        "high_band_fraction": 0.01031188031662793
+      }
+    },
+    {
+      "id": "ness-example-f300-p9000",
+      "geometry": "ness-example",
+      "lip_hz": 300,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 117.14741100713888,
+        "hz": 358.2089552238806,
+        "correlation": 0.9735601285403626,
+        "centroid": 765.8937889102124,
+        "high_band_fraction": 0.011975574345523916
+      }
+    },
+    {
+      "id": "ness-example-f400-p3000",
+      "geometry": "ness-example",
+      "lip_hz": 400,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 4.940907017537382,
+        "hz": 489.7959183673469,
+        "correlation": 0.9985800375688842,
+        "centroid": 547.630434050602,
+        "high_band_fraction": 1.6319094478765994e-07
+      }
+    },
+    {
+      "id": "ness-example-f400-p6000",
+      "geometry": "ness-example",
+      "lip_hz": 400,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 65.47771210388959,
+        "hz": 466.0194174757282,
+        "correlation": 0.9988140110650137,
+        "centroid": 924.7245065721582,
+        "high_band_fraction": 0.020857397836187914
+      }
+    },
+    {
+      "id": "ness-example-f400-p9000",
+      "geometry": "ness-example",
+      "lip_hz": 400,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 96.57475355564571,
+        "hz": 466.0194174757282,
+        "correlation": 0.9996913460175367,
+        "centroid": 922.1520332747234,
+        "high_band_fraction": 0.01880227606137931
+      }
+    },
+    {
+      "id": "ness-example-f550-p3000",
+      "geometry": "ness-example",
+      "lip_hz": 550,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 38.86135912155729,
+        "hz": 578.3132530120482,
+        "correlation": 0.9998445597862757,
+        "centroid": 834.181803423398,
+        "high_band_fraction": 0.03003210384814464
+      }
+    },
+    {
+      "id": "ness-example-f550-p6000",
+      "geometry": "ness-example",
+      "lip_hz": 550,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 74.66999219469227,
+        "hz": 578.3132530120482,
+        "correlation": 0.9994249729865197,
+        "centroid": 818.0621509992776,
+        "high_band_fraction": 0.025910609360733066
+      }
+    },
+    {
+      "id": "ness-example-f550-p9000",
+      "geometry": "ness-example",
+      "lip_hz": 550,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 111.29773594864028,
+        "hz": 578.3132530120482,
+        "correlation": 0.9988497054597736,
+        "centroid": 816.1917264190291,
+        "high_band_fraction": 0.024731058565942623
+      }
+    },
+    {
+      "id": "ness-example-f700-p3000",
+      "geometry": "ness-example",
+      "lip_hz": 700,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 0.4466411601498304,
+        "hz": 750.0,
+        "correlation": 0.9994784438516395,
+        "centroid": 746.1088531899491,
+        "high_band_fraction": 1.5394030286444481e-12
+      }
+    },
+    {
+      "id": "ness-example-f700-p6000",
+      "geometry": "ness-example",
+      "lip_hz": 700,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 122.87215877555327,
+        "hz": 705.8823529411765,
+        "correlation": 0.9999084928539003,
+        "centroid": 826.5167929698952,
+        "high_band_fraction": 0.02011377166618673
+      }
+    },
+    {
+      "id": "ness-example-f700-p9000",
+      "geometry": "ness-example",
+      "lip_hz": 700,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 184.87985266754222,
+        "hz": 705.8823529411765,
+        "correlation": 0.999927177452256,
+        "centroid": 834.99638314149,
+        "high_band_fraction": 0.02095457875031974
+      }
+    },
+    {
+      "id": "idealized-f300-p3000",
+      "geometry": "idealized",
+      "lip_hz": 300,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 55.829626546338204,
+        "hz": 350.3649635036496,
+        "correlation": 0.9992392335529594,
+        "centroid": 826.8196852024978,
+        "high_band_fraction": 0.012717854823382573
+      }
+    },
+    {
+      "id": "idealized-f300-p6000",
+      "geometry": "idealized",
+      "lip_hz": 300,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 113.6064633296733,
+        "hz": 350.3649635036496,
+        "correlation": 0.9986435114479781,
+        "centroid": 893.3802655382708,
+        "high_band_fraction": 0.039745609399469334
+      }
+    },
+    {
+      "id": "idealized-f300-p9000",
+      "geometry": "idealized",
+      "lip_hz": 300,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 176.51194164732053,
+        "hz": 350.3649635036496,
+        "correlation": 0.9977473670540513,
+        "centroid": 920.3961364147634,
+        "high_band_fraction": 0.051112788047549616
+      }
+    },
+    {
+      "id": "idealized-f400-p3000",
+      "geometry": "idealized",
+      "lip_hz": 400,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 144.7724273607768,
+        "hz": 400.0,
+        "correlation": 0.9931259129652849,
+        "centroid": 1681.4124065213903,
+        "high_band_fraction": 0.29293936197567233
+      }
+    },
+    {
+      "id": "idealized-f400-p6000",
+      "geometry": "idealized",
+      "lip_hz": 400,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 300.529742544205,
+        "hz": 400.0,
+        "correlation": 0.9921041768656962,
+        "centroid": 1801.9649324234954,
+        "high_band_fraction": 0.3272343591053695
+      }
+    },
+    {
+      "id": "idealized-f400-p9000",
+      "geometry": "idealized",
+      "lip_hz": 400,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 462.97356636073687,
+        "hz": 400.0,
+        "correlation": 0.9911748630403866,
+        "centroid": 1858.9003664247398,
+        "high_band_fraction": 0.3413644462110386
+      }
+    },
+    {
+      "id": "idealized-f550-p3000",
+      "geometry": "idealized",
+      "lip_hz": 550,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 0.29646985995525604,
+        "hz": 558.1395348837209,
+        "correlation": 0.9998985565486651,
+        "centroid": 556.8759877508141,
+        "high_band_fraction": 1.4656237823145753e-14
+      }
+    },
+    {
+      "id": "idealized-f550-p6000",
+      "geometry": "idealized",
+      "lip_hz": 550,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 169.90959224901465,
+        "hz": 600.0,
+        "correlation": 0.9993664347322465,
+        "centroid": 611.6982674157875,
+        "high_band_fraction": 0.0011650735279591401
+      }
+    },
+    {
+      "id": "idealized-f550-p9000",
+      "geometry": "idealized",
+      "lip_hz": 550,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 349.7006161121802,
+        "hz": 600.0,
+        "correlation": 0.9992925556343801,
+        "centroid": 619.5966249583198,
+        "high_band_fraction": 0.0015038121263481433
+      }
+    },
+    {
+      "id": "idealized-f700-p3000",
+      "geometry": "idealized",
+      "lip_hz": 700,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 165.83485891734114,
+        "hz": 705.8823529411765,
+        "correlation": 0.9981693084136002,
+        "centroid": 1052.925582173462,
+        "high_band_fraction": 0.1652437100928734
+      }
+    },
+    {
+      "id": "idealized-f700-p6000",
+      "geometry": "idealized",
+      "lip_hz": 700,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 352.8691742674302,
+        "hz": 705.8823529411765,
+        "correlation": 0.9972645100761629,
+        "centroid": 1141.8142852947628,
+        "high_band_fraction": 0.19510349269974903
+      }
+    },
+    {
+      "id": "idealized-f700-p9000",
+      "geometry": "idealized",
+      "lip_hz": 700,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 48000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 544.1684067375602,
+        "hz": 705.8823529411765,
+        "correlation": 0.9968082273786903,
+        "centroid": 1187.6124133681092,
+        "high_band_fraction": 0.20789994775492218
+      }
+    },
+    {
+      "id": "ness-example-f700-p9000-fine",
+      "geometry": "ness-example",
+      "lip_hz": 700,
+      "pressure_pa": 9000,
+      "ramp_s": 0.06,
+      "fs": 96000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 192.63082916362984,
+        "hz": 711.1111111111111,
+        "correlation": 0.9995421812710962,
+        "centroid": 815.3794808678072,
+        "high_band_fraction": 0.016393695531964174
+      }
+    },
+    {
+      "id": "ness-example-f700-p6000-fine",
+      "geometry": "ness-example",
+      "lip_hz": 700,
+      "pressure_pa": 6000,
+      "ramp_s": 0.06,
+      "fs": 96000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 140.68275913041114,
+        "hz": 716.4179104477612,
+        "correlation": 0.9934477607569284,
+        "centroid": 813.9507174727514,
+        "high_band_fraction": 0.017425714863240363
+      }
+    },
+    {
+      "id": "idealized-f550-p3000-fine",
+      "geometry": "idealized",
+      "lip_hz": 550,
+      "pressure_pa": 3000,
+      "ramp_s": 0.06,
+      "fs": 96000,
+      "metrics": {
+        "status": "periodic",
+        "rms": 0.25169253206270864,
+        "hz": 558.1395348837209,
+        "correlation": 0.9999442311657357,
+        "centroid": 557.1968242960522,
+        "high_band_fraction": 1.4563666676423083e-14
+      }
+    }
+  ],
+  "limitations": "Independent NESS reduced lip model; idealized bore differs from OpenWInD due to valve sections and solver assumptions. RMS normalization for listening only. No claim of 3D tissue or real instrument equivalence."
+}
