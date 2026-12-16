@@ -15,7 +15,12 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@v4
+      - name: Diagnose Windows PowerShell policy
+        if: runner.os == 'Windows'
+        run: powershell.exe -NoProfile -NonInteractive -Command 'Get-ExecutionPolicy -List'
       - uses: actions/setup-python@v5
+        env:
+          PSExecutionPolicyPreference: Bypass
         with:
           python-version: '3.12'
       - uses: actions/setup-node@v4

@@ -23,6 +23,8 @@ jobs:
         with:
           ref: dev-synthesis
       - uses: actions/setup-python@v5
+        env:
+          PSExecutionPolicyPreference: Bypass
         with:
           python-version: '3.12'
       - uses: actions/setup-node@v4

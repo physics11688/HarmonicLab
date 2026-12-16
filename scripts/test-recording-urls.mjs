@@ -1,5 +1,5 @@
 import {chromium} from 'playwright';import {spawn} from 'node:child_process';import {readFileSync} from 'node:fs';
-const server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});let browser;
+const server=spawn(process.platform==='win32'?'python':'python3',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});let browser;
 try{
  browser=await chromium.launch({headless:true});const page=await browser.newPage();const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
