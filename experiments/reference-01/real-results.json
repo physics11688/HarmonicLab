@@ -1,0 +1,1012 @@
+{
+  "dataset": "https://zenodo.org/records/15463260/files/01_AudioAndAnnotations.zip?download=1",
+  "doi": "10.5281/zenodo.15463260",
+  "citation": "Balke, Berndt, M\u00fcller (2025), doi:10.5334/tismir.252",
+  "train_songs": [
+    "Bach_IchStehAnDeinerKrippe",
+    "Crueger_AufAufMeinHerzMitFreuden",
+    "Drese_JesuGehVoran",
+    "Gesius_DuFriedensfuerstHerrJesuChrist",
+    "Jan_DuGrosserSchmerzensmann",
+    "Telemann_DerLiebenSonneLichtUndPracht"
+  ],
+  "held_out_songs": [
+    "Anonymous_AusMeinesHerzensGrunde",
+    "Gesius_BefiehlDuDeineWege",
+    "Vulpius_ChristusDerIstMeinLeben"
+  ],
+  "notes": [
+    {
+      "song": "Bach_IchStehAnDeinerKrippe",
+      "track": "01_AudioAndAnnotations/Bach_IchStehAnDeinerKrippe/tracks_normalized/01_tp.wav",
+      "offset_s": 41.5,
+      "hz": 474.6281812239538,
+      "correlation": 0.9995834827423096
+    },
+    {
+      "song": "Bach_IchStehAnDeinerKrippe",
+      "track": "01_AudioAndAnnotations/Bach_IchStehAnDeinerKrippe/tracks_normalized/01_tp.wav",
+      "offset_s": 2.0,
+      "hz": 552.4269711075096,
+      "correlation": 0.9995530843734741
+    },
+    {
+      "song": "Bach_IchStehAnDeinerKrippe",
+      "track": "01_AudioAndAnnotations/Bach_IchStehAnDeinerKrippe/tracks_normalized/02_tp.wav",
+      "offset_s": 17.0,
+      "hz": 330.5791400380096,
+      "correlation": 0.9995187520980835
+    },
+    {
+      "song": "Bach_IchStehAnDeinerKrippe",
+      "track": "01_AudioAndAnnotations/Bach_IchStehAnDeinerKrippe/tracks_normalized/01_tp.wav",
+      "offset_s": 28.0,
+      "hz": 444.2125136795412,
+      "correlation": 0.99947589635849
+    },
+    {
+      "song": "Bach_IchStehAnDeinerKrippe",
+      "track": "01_AudioAndAnnotations/Bach_IchStehAnDeinerKrippe/tracks_normalized/01_tp.wav",
+      "offset_s": 44.0,
+      "hz": 495.6143156846748,
+      "correlation": 0.9994569420814514
+    },
+    {
+      "song": "Bach_IchStehAnDeinerKrippe",
+      "track": "01_AudioAndAnnotations/Bach_IchStehAnDeinerKrippe/tracks_normalized/02_tp.wav",
+      "offset_s": 11.0,
+      "hz": 278.9261004482606,
+      "correlation": 0.9993391036987305
+    },
+    {
+      "song": "Bach_IchStehAnDeinerKrippe",
+      "track": "01_AudioAndAnnotations/Bach_IchStehAnDeinerKrippe/tracks_normalized/01_tp.wav",
+      "offset_s": 23.5,
+      "hz": 371.9750150734772,
+      "correlation": 0.9993297457695007
+    },
+    {
+      "song": "Bach_IchStehAnDeinerKrippe",
+      "track": "01_AudioAndAnnotations/Bach_IchStehAnDeinerKrippe/tracks_normalized/02_tp.wav",
+      "offset_s": 2.0,
+      "hz": 372.48382756643366,
+      "correlation": 0.9992842078208923
+    },
+    {
+      "song": "Crueger_AufAufMeinHerzMitFreuden",
+      "track": "01_AudioAndAnnotations/Crueger_AufAufMeinHerzMitFreuden/tracks_normalized/01_tp.wav",
+      "offset_s": 10.0,
+      "hz": 440.14275128361123,
+      "correlation": 0.9999018907546997
+    },
+    {
+      "song": "Crueger_AufAufMeinHerzMitFreuden",
+      "track": "01_AudioAndAnnotations/Crueger_AufAufMeinHerzMitFreuden/tracks_normalized/02_tp.wav",
+      "offset_s": 47.5,
+      "hz": 395.91177610892333,
+      "correlation": 0.9997479915618896
+    },
+    {
+      "song": "Crueger_AufAufMeinHerzMitFreuden",
+      "track": "01_AudioAndAnnotations/Crueger_AufAufMeinHerzMitFreuden/tracks_normalized/02_tp.wav",
+      "offset_s": 5.0,
+      "hz": 263.66710347117515,
+      "correlation": 0.9996994137763977
+    },
+    {
+      "song": "Crueger_AufAufMeinHerzMitFreuden",
+      "track": "01_AudioAndAnnotations/Crueger_AufAufMeinHerzMitFreuden/tracks_normalized/01_tp.wav",
+      "offset_s": 14.5,
+      "hz": 348.2683261203709,
+      "correlation": 0.9996336102485657
+    },
+    {
+      "song": "Crueger_AufAufMeinHerzMitFreuden",
+      "track": "01_AudioAndAnnotations/Crueger_AufAufMeinHerzMitFreuden/tracks_normalized/01_tp.wav",
+      "offset_s": 43.0,
+      "hz": 521.1420811436941,
+      "correlation": 0.9996280074119568
+    },
+    {
+      "song": "Crueger_AufAufMeinHerzMitFreuden",
+      "track": "01_AudioAndAnnotations/Crueger_AufAufMeinHerzMitFreuden/tracks_normalized/01_tp.wav",
+      "offset_s": 16.0,
+      "hz": 294.63046745425515,
+      "correlation": 0.9995852112770081
+    },
+    {
+      "song": "Crueger_AufAufMeinHerzMitFreuden",
+      "track": "01_AudioAndAnnotations/Crueger_AufAufMeinHerzMitFreuden/tracks_normalized/02_tp.wav",
+      "offset_s": 33.5,
+      "hz": 296.4655081693267,
+      "correlation": 0.999538779258728
+    },
+    {
+      "song": "Crueger_AufAufMeinHerzMitFreuden",
+      "track": "01_AudioAndAnnotations/Crueger_AufAufMeinHerzMitFreuden/tracks_normalized/02_tp.wav",
+      "offset_s": 21.5,
+      "hz": 330.6649475923587,
+      "correlation": 0.9994980096817017
+    },
+    {
+      "song": "Drese_JesuGehVoran",
+      "track": "01_AudioAndAnnotations/Drese_JesuGehVoran/tracks_normalized/01_tp.wav",
+      "offset_s": 3.0,
+      "hz": 444.558127066638,
+      "correlation": 0.9998561143875122
+    },
+    {
+      "song": "Drese_JesuGehVoran",
+      "track": "01_AudioAndAnnotations/Drese_JesuGehVoran/tracks_normalized/01_tp.wav",
+      "offset_s": 6.5,
+      "hz": 495.5836166120667,
+      "correlation": 0.9996896386146545
+    },
+    {
+      "song": "Drese_JesuGehVoran",
+      "track": "01_AudioAndAnnotations/Drese_JesuGehVoran/tracks_normalized/01_tp.wav",
+      "offset_s": 19.5,
+      "hz": 375.14973149920786,
+      "correlation": 0.9996859431266785
+    },
+    {
+      "song": "Drese_JesuGehVoran",
+      "track": "01_AudioAndAnnotations/Drese_JesuGehVoran/tracks_normalized/02_tp.wav",
+      "offset_s": 3.0,
+      "hz": 296.2829917019699,
+      "correlation": 0.9996387362480164
+    },
+    {
+      "song": "Drese_JesuGehVoran",
+      "track": "01_AudioAndAnnotations/Drese_JesuGehVoran/tracks_normalized/02_tp.wav",
+      "offset_s": 29.0,
+      "hz": 247.31107432123832,
+      "correlation": 0.9996362328529358
+    },
+    {
+      "song": "Drese_JesuGehVoran",
+      "track": "01_AudioAndAnnotations/Drese_JesuGehVoran/tracks_normalized/01_tp.wav",
+      "offset_s": 9.5,
+      "hz": 396.2627790677621,
+      "correlation": 0.9995588660240173
+    },
+    {
+      "song": "Drese_JesuGehVoran",
+      "track": "01_AudioAndAnnotations/Drese_JesuGehVoran/tracks_normalized/01_tp.wav",
+      "offset_s": 11.5,
+      "hz": 591.7611158870824,
+      "correlation": 0.9995007514953613
+    },
+    {
+      "song": "Drese_JesuGehVoran",
+      "track": "01_AudioAndAnnotations/Drese_JesuGehVoran/tracks_normalized/02_tp.wav",
+      "offset_s": 19.5,
+      "hz": 315.22592331737854,
+      "correlation": 0.9989075064659119
+    },
+    {
+      "song": "Gesius_DuFriedensfuerstHerrJesuChrist",
+      "track": "01_AudioAndAnnotations/Gesius_DuFriedensfuerstHerrJesuChrist/tracks_normalized/01_tp.wav",
+      "offset_s": 19.0,
+      "hz": 448.2137921246494,
+      "correlation": 0.9997076988220215
+    },
+    {
+      "song": "Gesius_DuFriedensfuerstHerrJesuChrist",
+      "track": "01_AudioAndAnnotations/Gesius_DuFriedensfuerstHerrJesuChrist/tracks_normalized/01_tp.wav",
+      "offset_s": 4.0,
+      "hz": 475.2960965265317,
+      "correlation": 0.9995808005332947
+    },
+    {
+      "song": "Gesius_DuFriedensfuerstHerrJesuChrist",
+      "track": "01_AudioAndAnnotations/Gesius_DuFriedensfuerstHerrJesuChrist/tracks_normalized/02_tp.wav",
+      "offset_s": 14.5,
+      "hz": 333.534655247542,
+      "correlation": 0.9995701909065247
+    },
+    {
+      "song": "Gesius_DuFriedensfuerstHerrJesuChrist",
+      "track": "01_AudioAndAnnotations/Gesius_DuFriedensfuerstHerrJesuChrist/tracks_normalized/02_tp.wav",
+      "offset_s": 4.5,
+      "hz": 355.32956561859413,
+      "correlation": 0.9994645714759827
+    },
+    {
+      "song": "Gesius_DuFriedensfuerstHerrJesuChrist",
+      "track": "01_AudioAndAnnotations/Gesius_DuFriedensfuerstHerrJesuChrist/tracks_normalized/01_tp.wav",
+      "offset_s": 8.0,
+      "hz": 396.5985120217089,
+      "correlation": 0.999347984790802
+    },
+    {
+      "song": "Gesius_DuFriedensfuerstHerrJesuChrist",
+      "track": "01_AudioAndAnnotations/Gesius_DuFriedensfuerstHerrJesuChrist/tracks_normalized/01_tp.wav",
+      "offset_s": 26.5,
+      "hz": 333.8249918937965,
+      "correlation": 0.9993193745613098
+    },
+    {
+      "song": "Gesius_DuFriedensfuerstHerrJesuChrist",
+      "track": "01_AudioAndAnnotations/Gesius_DuFriedensfuerstHerrJesuChrist/tracks_normalized/01_tp.wav",
+      "offset_s": 32.0,
+      "hz": 353.0363166354039,
+      "correlation": 0.9990713596343994
+    },
+    {
+      "song": "Gesius_DuFriedensfuerstHerrJesuChrist",
+      "track": "01_AudioAndAnnotations/Gesius_DuFriedensfuerstHerrJesuChrist/tracks_normalized/02_tp.wav",
+      "offset_s": 26.5,
+      "hz": 263.770665045764,
+      "correlation": 0.9989679455757141
+    },
+    {
+      "song": "Jan_DuGrosserSchmerzensmann",
+      "track": "01_AudioAndAnnotations/Jan_DuGrosserSchmerzensmann/tracks_normalized/01_tp.wav",
+      "offset_s": 8.5,
+      "hz": 444.44970851407686,
+      "correlation": 0.9998446106910706
+    },
+    {
+      "song": "Jan_DuGrosserSchmerzensmann",
+      "track": "01_AudioAndAnnotations/Jan_DuGrosserSchmerzensmann/tracks_normalized/01_tp.wav",
+      "offset_s": 3.5,
+      "hz": 494.7840582165936,
+      "correlation": 0.9997276663780212
+    },
+    {
+      "song": "Jan_DuGrosserSchmerzensmann",
+      "track": "01_AudioAndAnnotations/Jan_DuGrosserSchmerzensmann/tracks_normalized/02_tp.wav",
+      "offset_s": 28.5,
+      "hz": 331.21359096454455,
+      "correlation": 0.9996646046638489
+    },
+    {
+      "song": "Jan_DuGrosserSchmerzensmann",
+      "track": "01_AudioAndAnnotations/Jan_DuGrosserSchmerzensmann/tracks_normalized/01_tp.wav",
+      "offset_s": 23.0,
+      "hz": 372.0638934351459,
+      "correlation": 0.9995072484016418
+    },
+    {
+      "song": "Jan_DuGrosserSchmerzensmann",
+      "track": "01_AudioAndAnnotations/Jan_DuGrosserSchmerzensmann/tracks_normalized/01_tp.wav",
+      "offset_s": 38.0,
+      "hz": 332.81072451743944,
+      "correlation": 0.9993652701377869
+    },
+    {
+      "song": "Jan_DuGrosserSchmerzensmann",
+      "track": "01_AudioAndAnnotations/Jan_DuGrosserSchmerzensmann/tracks_normalized/02_tp.wav",
+      "offset_s": 8.5,
+      "hz": 371.4502065615861,
+      "correlation": 0.9993011355400085
+    },
+    {
+      "song": "Jan_DuGrosserSchmerzensmann",
+      "track": "01_AudioAndAnnotations/Jan_DuGrosserSchmerzensmann/tracks_normalized/02_tp.wav",
+      "offset_s": 23.0,
+      "hz": 296.37684254926455,
+      "correlation": 0.9992838501930237
+    },
+    {
+      "song": "Jan_DuGrosserSchmerzensmann",
+      "track": "01_AudioAndAnnotations/Jan_DuGrosserSchmerzensmann/tracks_normalized/01_tp.wav",
+      "offset_s": 2.0,
+      "hz": 396.8168550616348,
+      "correlation": 0.9992344379425049
+    },
+    {
+      "song": "Telemann_DerLiebenSonneLichtUndPracht",
+      "track": "01_AudioAndAnnotations/Telemann_DerLiebenSonneLichtUndPracht/tracks_normalized/01_tp.wav",
+      "offset_s": 36.0,
+      "hz": 527.2700880920474,
+      "correlation": 0.9998279809951782
+    },
+    {
+      "song": "Telemann_DerLiebenSonneLichtUndPracht",
+      "track": "01_AudioAndAnnotations/Telemann_DerLiebenSonneLichtUndPracht/tracks_normalized/01_tp.wav",
+      "offset_s": 20.0,
+      "hz": 448.2707692540207,
+      "correlation": 0.9998142719268799
+    },
+    {
+      "song": "Telemann_DerLiebenSonneLichtUndPracht",
+      "track": "01_AudioAndAnnotations/Telemann_DerLiebenSonneLichtUndPracht/tracks_normalized/02_tp.wav",
+      "offset_s": 2.0,
+      "hz": 335.8127201666078,
+      "correlation": 0.9997405409812927
+    },
+    {
+      "song": "Telemann_DerLiebenSonneLichtUndPracht",
+      "track": "01_AudioAndAnnotations/Telemann_DerLiebenSonneLichtUndPracht/tracks_normalized/02_tp.wav",
+      "offset_s": 29.0,
+      "hz": 298.21566743989627,
+      "correlation": 0.9997009634971619
+    },
+    {
+      "song": "Telemann_DerLiebenSonneLichtUndPracht",
+      "track": "01_AudioAndAnnotations/Telemann_DerLiebenSonneLichtUndPracht/tracks_normalized/01_tp.wav",
+      "offset_s": 12.0,
+      "hz": 335.2023646773935,
+      "correlation": 0.999682605266571
+    },
+    {
+      "song": "Telemann_DerLiebenSonneLichtUndPracht",
+      "track": "01_AudioAndAnnotations/Telemann_DerLiebenSonneLichtUndPracht/tracks_normalized/01_tp.wav",
+      "offset_s": 48.5,
+      "hz": 396.9075607430075,
+      "correlation": 0.9996606111526489
+    },
+    {
+      "song": "Telemann_DerLiebenSonneLichtUndPracht",
+      "track": "01_AudioAndAnnotations/Telemann_DerLiebenSonneLichtUndPracht/tracks_normalized/02_tp.wav",
+      "offset_s": 21.5,
+      "hz": 374.68098591781995,
+      "correlation": 0.9995800256729126
+    },
+    {
+      "song": "Telemann_DerLiebenSonneLichtUndPracht",
+      "track": "01_AudioAndAnnotations/Telemann_DerLiebenSonneLichtUndPracht/tracks_normalized/01_tp.wav",
+      "offset_s": 37.5,
+      "hz": 499.090229513542,
+      "correlation": 0.9994876384735107
+    },
+    {
+      "song": "Anonymous_AusMeinesHerzensGrunde",
+      "track": "01_AudioAndAnnotations/Anonymous_AusMeinesHerzensGrunde/tracks_normalized/01_tp.wav",
+      "offset_s": 10.0,
+      "hz": 444.15331626033026,
+      "correlation": 0.9998775720596313
+    },
+    {
+      "song": "Anonymous_AusMeinesHerzensGrunde",
+      "track": "01_AudioAndAnnotations/Anonymous_AusMeinesHerzensGrunde/tracks_normalized/01_tp.wav",
+      "offset_s": 36.5,
+      "hz": 592.6338615963186,
+      "correlation": 0.9998417496681213
+    },
+    {
+      "song": "Anonymous_AusMeinesHerzensGrunde",
+      "track": "01_AudioAndAnnotations/Anonymous_AusMeinesHerzensGrunde/tracks_normalized/01_tp.wav",
+      "offset_s": 11.5,
+      "hz": 393.49065455728993,
+      "correlation": 0.9998337030410767
+    },
+    {
+      "song": "Anonymous_AusMeinesHerzensGrunde",
+      "track": "01_AudioAndAnnotations/Anonymous_AusMeinesHerzensGrunde/tracks_normalized/02_tp.wav",
+      "offset_s": 10.5,
+      "hz": 371.8190443866558,
+      "correlation": 0.9997103810310364
+    },
+    {
+      "song": "Anonymous_AusMeinesHerzensGrunde",
+      "track": "01_AudioAndAnnotations/Anonymous_AusMeinesHerzensGrunde/tracks_normalized/02_tp.wav",
+      "offset_s": 26.0,
+      "hz": 396.4489869443695,
+      "correlation": 0.9996666312217712
+    },
+    {
+      "song": "Anonymous_AusMeinesHerzensGrunde",
+      "track": "01_AudioAndAnnotations/Anonymous_AusMeinesHerzensGrunde/tracks_normalized/02_tp.wav",
+      "offset_s": 45.5,
+      "hz": 311.4529153355209,
+      "correlation": 0.9996112585067749
+    },
+    {
+      "song": "Anonymous_AusMeinesHerzensGrunde",
+      "track": "01_AudioAndAnnotations/Anonymous_AusMeinesHerzensGrunde/tracks_normalized/02_tp.wav",
+      "offset_s": 20.0,
+      "hz": 297.94440343474486,
+      "correlation": 0.9995768070220947
+    },
+    {
+      "song": "Anonymous_AusMeinesHerzensGrunde",
+      "track": "01_AudioAndAnnotations/Anonymous_AusMeinesHerzensGrunde/tracks_normalized/02_tp.wav",
+      "offset_s": 15.0,
+      "hz": 332.91254824599264,
+      "correlation": 0.9995425343513489
+    },
+    {
+      "song": "Gesius_BefiehlDuDeineWege",
+      "track": "01_AudioAndAnnotations/Gesius_BefiehlDuDeineWege/tracks_normalized/01_tp.wav",
+      "offset_s": 21.0,
+      "hz": 444.37731702157885,
+      "correlation": 0.9996987581253052
+    },
+    {
+      "song": "Gesius_BefiehlDuDeineWege",
+      "track": "01_AudioAndAnnotations/Gesius_BefiehlDuDeineWege/tracks_normalized/01_tp.wav",
+      "offset_s": 43.0,
+      "hz": 296.26435992943124,
+      "correlation": 0.9996688961982727
+    },
+    {
+      "song": "Gesius_BefiehlDuDeineWege",
+      "track": "01_AudioAndAnnotations/Gesius_BefiehlDuDeineWege/tracks_normalized/02_tp.wav",
+      "offset_s": 21.5,
+      "hz": 333.0544223923341,
+      "correlation": 0.9996343851089478
+    },
+    {
+      "song": "Gesius_BefiehlDuDeineWege",
+      "track": "01_AudioAndAnnotations/Gesius_BefiehlDuDeineWege/tracks_normalized/02_tp.wav",
+      "offset_s": 43.0,
+      "hz": 296.1468700635837,
+      "correlation": 0.9995039105415344
+    },
+    {
+      "song": "Gesius_BefiehlDuDeineWege",
+      "track": "01_AudioAndAnnotations/Gesius_BefiehlDuDeineWege/tracks_normalized/01_tp.wav",
+      "offset_s": 38.0,
+      "hz": 332.6463046825421,
+      "correlation": 0.9994109869003296
+    },
+    {
+      "song": "Gesius_BefiehlDuDeineWege",
+      "track": "01_AudioAndAnnotations/Gesius_BefiehlDuDeineWege/tracks_normalized/02_tp.wav",
+      "offset_s": 32.5,
+      "hz": 266.61909280824375,
+      "correlation": 0.9993824362754822
+    },
+    {
+      "song": "Gesius_BefiehlDuDeineWege",
+      "track": "01_AudioAndAnnotations/Gesius_BefiehlDuDeineWege/tracks_normalized/02_tp.wav",
+      "offset_s": 16.0,
+      "hz": 353.30091381057053,
+      "correlation": 0.9993242025375366
+    },
+    {
+      "song": "Gesius_BefiehlDuDeineWege",
+      "track": "01_AudioAndAnnotations/Gesius_BefiehlDuDeineWege/tracks_normalized/01_tp.wav",
+      "offset_s": 32.0,
+      "hz": 353.67913639434306,
+      "correlation": 0.9993168711662292
+    }
+  ],
+  "models": {
+    "wave": {
+      "loss": [
+        1.4886335134506226,
+        1.0916295051574707,
+        0.7794367074966431,
+        0.6852055788040161,
+        0.8706506490707397,
+        0.8014850616455078,
+        0.730969250202179
+      ],
+      "held_out": [
+        {
+          "reference": {
+            "rms": 0.06005827337503433,
+            "centroid_hz": 713.1687233553373,
+            "high_band_fraction": 0.003060535982888308
+          },
+          "synth": {
+            "rms": 0.05546541139483452,
+            "centroid_hz": 711.1767199679235,
+            "high_band_fraction": 0.004223718441109319
+          },
+          "multires_spectral_loss": 0.1937500685453415
+        },
+        {
+          "reference": {
+            "rms": 0.060016680508852005,
+            "centroid_hz": 1160.1097850516003,
+            "high_band_fraction": 0.012663050124973941
+          },
+          "synth": {
+            "rms": 0.055745575577020645,
+            "centroid_hz": 940.9619575550965,
+            "high_band_fraction": 0.030167885846843826
+          },
+          "multires_spectral_loss": 0.5952348709106445
+        },
+        {
+          "reference": {
+            "rms": 0.06005941703915596,
+            "centroid_hz": 729.9820980756338,
+            "high_band_fraction": 0.004581028262848972
+          },
+          "synth": {
+            "rms": 0.05462855100631714,
+            "centroid_hz": 677.2590810415824,
+            "high_band_fraction": 0.0019563698816075586
+          },
+          "multires_spectral_loss": 0.20774877071380615
+        },
+        {
+          "reference": {
+            "rms": 0.059974029660224915,
+            "centroid_hz": 743.294436671807,
+            "high_band_fraction": 0.04155180755163629
+          },
+          "synth": {
+            "rms": 0.05307324603199959,
+            "centroid_hz": 867.021741979127,
+            "high_band_fraction": 0.021639251615542435
+          },
+          "multires_spectral_loss": 0.41675400733947754
+        },
+        {
+          "reference": {
+            "rms": 0.05994654446840286,
+            "centroid_hz": 693.1378503960992,
+            "high_band_fraction": 0.0010737668815200988
+          },
+          "synth": {
+            "rms": 0.05486968532204628,
+            "centroid_hz": 656.1472577539095,
+            "high_band_fraction": 0.000930798662321631
+          },
+          "multires_spectral_loss": 0.1847071647644043
+        },
+        {
+          "reference": {
+            "rms": 0.06005595251917839,
+            "centroid_hz": 775.5799118248203,
+            "high_band_fraction": 0.021424714404358128
+          },
+          "synth": {
+            "rms": 0.05332866311073303,
+            "centroid_hz": 796.1071402384385,
+            "high_band_fraction": 0.008550376910035155
+          },
+          "multires_spectral_loss": 0.4759298264980316
+        },
+        {
+          "reference": {
+            "rms": 0.06006646156311035,
+            "centroid_hz": 920.9596892438607,
+            "high_band_fraction": 0.0075350323334498846
+          },
+          "synth": {
+            "rms": 0.05356929451227188,
+            "centroid_hz": 784.1074239306049,
+            "high_band_fraction": 0.009616188553919373
+          },
+          "multires_spectral_loss": 0.44684135913848877
+        },
+        {
+          "reference": {
+            "rms": 0.0600573793053627,
+            "centroid_hz": 671.3884883019846,
+            "high_band_fraction": 0.006035854047406036
+          },
+          "synth": {
+            "rms": 0.05314945429563522,
+            "centroid_hz": 689.0437146658427,
+            "high_band_fraction": 0.007443005379052095
+          },
+          "multires_spectral_loss": 0.32966068387031555
+        },
+        {
+          "reference": {
+            "rms": 0.060008734464645386,
+            "centroid_hz": 862.8767449055622,
+            "high_band_fraction": 0.03355846958311044
+          },
+          "synth": {
+            "rms": 0.053300537168979645,
+            "centroid_hz": 820.7513538510283,
+            "high_band_fraction": 0.017545496632477287
+          },
+          "multires_spectral_loss": 0.41227614879608154
+        },
+        {
+          "reference": {
+            "rms": 0.06003960222005844,
+            "centroid_hz": 763.0755911166426,
+            "high_band_fraction": 0.010948180860323314
+          },
+          "synth": {
+            "rms": 0.05330425873398781,
+            "centroid_hz": 749.1111770649077,
+            "high_band_fraction": 0.008165466590973988
+          },
+          "multires_spectral_loss": 0.4044276177883148
+        },
+        {
+          "reference": {
+            "rms": 0.060045525431632996,
+            "centroid_hz": 519.8755891260213,
+            "high_band_fraction": 0.00265764117305952
+          },
+          "synth": {
+            "rms": 0.053778260946273804,
+            "centroid_hz": 556.7237798096456,
+            "high_band_fraction": 0.0008554675600639562
+          },
+          "multires_spectral_loss": 0.2858954966068268
+        },
+        {
+          "reference": {
+            "rms": 0.05998406559228897,
+            "centroid_hz": 779.9768743367691,
+            "high_band_fraction": 0.0017314318943666075
+          },
+          "synth": {
+            "rms": 0.05292673781514168,
+            "centroid_hz": 714.1293964471625,
+            "high_band_fraction": 0.00662845220490893
+          },
+          "multires_spectral_loss": 0.37658992409706116
+        },
+        {
+          "reference": {
+            "rms": 0.060073867440223694,
+            "centroid_hz": 619.2967566764261,
+            "high_band_fraction": 0.0003843227014564219
+          },
+          "synth": {
+            "rms": 0.05364605411887169,
+            "centroid_hz": 572.7673671925779,
+            "high_band_fraction": 0.0009112941478244983
+          },
+          "multires_spectral_loss": 0.28551581501960754
+        },
+        {
+          "reference": {
+            "rms": 0.05998295173048973,
+            "centroid_hz": 530.2426319187324,
+            "high_band_fraction": 0.002681719510602306
+          },
+          "synth": {
+            "rms": 0.05292920395731926,
+            "centroid_hz": 568.2496197602419,
+            "high_band_fraction": 0.0007807437973209745
+          },
+          "multires_spectral_loss": 0.4549998342990875
+        },
+        {
+          "reference": {
+            "rms": 0.060041237622499466,
+            "centroid_hz": 593.1280659518291,
+            "high_band_fraction": 0.026679511771063782
+          },
+          "synth": {
+            "rms": 0.05358655005693436,
+            "centroid_hz": 688.817711361207,
+            "high_band_fraction": 0.007786837222285502
+          },
+          "multires_spectral_loss": 0.47517430782318115
+        },
+        {
+          "reference": {
+            "rms": 0.06006079539656639,
+            "centroid_hz": 764.7097220768161,
+            "high_band_fraction": 0.024331528393172853
+          },
+          "synth": {
+            "rms": 0.05299071967601776,
+            "centroid_hz": 812.7679092800723,
+            "high_band_fraction": 0.020191692949031885
+          },
+          "multires_spectral_loss": 0.27796629071235657
+        }
+      ],
+      "parameters": 6348
+    },
+    "pulse": {
+      "loss": [
+        2.1749446392059326,
+        1.874690294265747,
+        1.5753172636032104,
+        1.3675867319107056,
+        1.3289051055908203,
+        1.100449562072754,
+        0.8037724494934082
+      ],
+      "held_out": [
+        {
+          "reference": {
+            "rms": 0.06005827337503433,
+            "centroid_hz": 713.1687233553373,
+            "high_band_fraction": 0.003060535982888308
+          },
+          "synth": {
+            "rms": 0.05394350364804268,
+            "centroid_hz": 840.9996512907315,
+            "high_band_fraction": 0.01478271446668488
+          },
+          "multires_spectral_loss": 0.2939502000808716
+        },
+        {
+          "reference": {
+            "rms": 0.060016680508852005,
+            "centroid_hz": 1160.1097850516003,
+            "high_band_fraction": 0.012663050124973941
+          },
+          "synth": {
+            "rms": 0.05886790156364441,
+            "centroid_hz": 1072.2503511313134,
+            "high_band_fraction": 0.018909120212283297
+          },
+          "multires_spectral_loss": 0.9781177639961243
+        },
+        {
+          "reference": {
+            "rms": 0.06005941703915596,
+            "centroid_hz": 729.9820980756338,
+            "high_band_fraction": 0.004581028262848972
+          },
+          "synth": {
+            "rms": 0.05084490776062012,
+            "centroid_hz": 832.8822267596003,
+            "high_band_fraction": 0.009417173036419545
+          },
+          "multires_spectral_loss": 0.2758360207080841
+        },
+        {
+          "reference": {
+            "rms": 0.059974029660224915,
+            "centroid_hz": 743.294436671807,
+            "high_band_fraction": 0.04155180755163629
+          },
+          "synth": {
+            "rms": 0.049480028450489044,
+            "centroid_hz": 831.9008164664657,
+            "high_band_fraction": 0.01258417688997808
+          },
+          "multires_spectral_loss": 0.47231873869895935
+        },
+        {
+          "reference": {
+            "rms": 0.05994654446840286,
+            "centroid_hz": 693.1378503960992,
+            "high_band_fraction": 0.0010737668815200988
+          },
+          "synth": {
+            "rms": 0.05100465565919876,
+            "centroid_hz": 832.5374546089147,
+            "high_band_fraction": 0.00880661841319845
+          },
+          "multires_spectral_loss": 0.3715430796146393
+        },
+        {
+          "reference": {
+            "rms": 0.06005595251917839,
+            "centroid_hz": 775.5799118248203,
+            "high_band_fraction": 0.021424714404358128
+          },
+          "synth": {
+            "rms": 0.04573475569486618,
+            "centroid_hz": 821.4690317475336,
+            "high_band_fraction": 0.014925923149756208
+          },
+          "multires_spectral_loss": 0.5981184840202332
+        },
+        {
+          "reference": {
+            "rms": 0.06006646156311035,
+            "centroid_hz": 920.9596892438607,
+            "high_band_fraction": 0.0075350323334498846
+          },
+          "synth": {
+            "rms": 0.044854696840047836,
+            "centroid_hz": 815.5622990206878,
+            "high_band_fraction": 0.024879428603945833
+          },
+          "multires_spectral_loss": 0.4746365547180176
+        },
+        {
+          "reference": {
+            "rms": 0.0600573793053627,
+            "centroid_hz": 671.3884883019846,
+            "high_band_fraction": 0.006035854047406036
+          },
+          "synth": {
+            "rms": 0.04686446860432625,
+            "centroid_hz": 828.7514508267403,
+            "high_band_fraction": 0.017640870443186796
+          },
+          "multires_spectral_loss": 0.4319290220737457
+        },
+        {
+          "reference": {
+            "rms": 0.060008734464645386,
+            "centroid_hz": 862.8767449055622,
+            "high_band_fraction": 0.03355846958311044
+          },
+          "synth": {
+            "rms": 0.053848788142204285,
+            "centroid_hz": 840.7866018751104,
+            "high_band_fraction": 0.014674847675575595
+          },
+          "multires_spectral_loss": 0.4459114372730255
+        },
+        {
+          "reference": {
+            "rms": 0.06003960222005844,
+            "centroid_hz": 763.0755911166426,
+            "high_band_fraction": 0.010948180860323314
+          },
+          "synth": {
+            "rms": 0.04469278082251549,
+            "centroid_hz": 815.7530452261182,
+            "high_band_fraction": 0.025700142877823427
+          },
+          "multires_spectral_loss": 0.49130335450172424
+        },
+        {
+          "reference": {
+            "rms": 0.060045525431632996,
+            "centroid_hz": 519.8755891260213,
+            "high_band_fraction": 0.00265764117305952
+          },
+          "synth": {
+            "rms": 0.046951889991760254,
+            "centroid_hz": 828.7812635339296,
+            "high_band_fraction": 0.01946096469459487
+          },
+          "multires_spectral_loss": 0.525935173034668
+        },
+        {
+          "reference": {
+            "rms": 0.05998406559228897,
+            "centroid_hz": 779.9768743367691,
+            "high_band_fraction": 0.0017314318943666075
+          },
+          "synth": {
+            "rms": 0.04464799538254738,
+            "centroid_hz": 815.7863978782092,
+            "high_band_fraction": 0.02578520590889629
+          },
+          "multires_spectral_loss": 0.5135228633880615
+        },
+        {
+          "reference": {
+            "rms": 0.060073867440223694,
+            "centroid_hz": 619.2967566764261,
+            "high_band_fraction": 0.0003843227014564219
+          },
+          "synth": {
+            "rms": 0.04694467410445213,
+            "centroid_hz": 828.6735026061564,
+            "high_band_fraction": 0.01422600005295604
+          },
+          "multires_spectral_loss": 0.4479858875274658
+        },
+        {
+          "reference": {
+            "rms": 0.05998295173048973,
+            "centroid_hz": 530.2426319187324,
+            "high_band_fraction": 0.002681719510602306
+          },
+          "synth": {
+            "rms": 0.04445404186844826,
+            "centroid_hz": 791.883783829377,
+            "high_band_fraction": 0.03792868326960945
+          },
+          "multires_spectral_loss": 0.8742979168891907
+        },
+        {
+          "reference": {
+            "rms": 0.060041237622499466,
+            "centroid_hz": 593.1280659518291,
+            "high_band_fraction": 0.026679511771063782
+          },
+          "synth": {
+            "rms": 0.04831572249531746,
+            "centroid_hz": 829.0828798266315,
+            "high_band_fraction": 0.016764691876554674
+          },
+          "multires_spectral_loss": 0.5952138304710388
+        },
+        {
+          "reference": {
+            "rms": 0.06006079539656639,
+            "centroid_hz": 764.7097220768161,
+            "high_band_fraction": 0.024331528393172853
+          },
+          "synth": {
+            "rms": 0.04833530634641647,
+            "centroid_hz": 829.0952369147399,
+            "high_band_fraction": 0.016615572435673846
+          },
+          "multires_spectral_loss": 0.3916670083999634
+        }
+      ],
+      "parameters": 6348
+    }
+  },
+  "physical": [
+    {
+      "id": "c12-f400",
+      "hz": 338.05438163053293,
+      "centroid": 339.15258636052056,
+      "high_band": 7.728864328064187e-09
+    },
+    {
+      "id": "c32-f400",
+      "hz": 696.4674233222423,
+      "centroid": 716.4570519544493,
+      "high_band": 0.003373097797086313
+    },
+    {
+      "id": "c32-f750",
+      "hz": 694.1626758259619,
+      "centroid": 747.7013093814646,
+      "high_band": 0.009124012955645527
+    },
+    {
+      "id": "periph2-center25",
+      "hz": 348.12790391192186,
+      "centroid": 788.2422539661055,
+      "high_band": 0.037783535511379536
+    },
+    {
+      "id": "periph4-center25",
+      "hz": 389.0306022578656,
+      "centroid": 416.0709846993145,
+      "high_band": 4.604547391418972e-07
+    },
+    {
+      "id": "periph8-center25",
+      "hz": 214.26782800657165,
+      "centroid": 675.3622790568127,
+      "high_band": 3.8475815681813306e-05
+    },
+    {
+      "id": "periph8-center55",
+      "hz": 701.6870321426929,
+      "centroid": 790.8960788236271,
+      "high_band": 0.009910387719040832
+    },
+    {
+      "id": "periph8-center100",
+      "hz": 227.00650371099056,
+      "centroid": 1110.7272816958418,
+      "high_band": 0.05247910756798577
+    },
+    {
+      "id": "damp3-a2",
+      "hz": 972.6875057808187,
+      "centroid": 1039.5148337091914,
+      "high_band": 0.0051425486407250766
+    },
+    {
+      "id": "damp3-a6",
+      "hz": 334.1287953651727,
+      "centroid": 644.183758621757,
+      "high_band": 0.006578350712819763
+    },
+    {
+      "id": "damp10-a6",
+      "hz": 335.03193824704874,
+      "centroid": 651.8388023924009,
+      "high_band": 0.007563351871991614
+    },
+    {
+      "id": "damp20-a6",
+      "hz": 337.0835801116518,
+      "centroid": 349.80266385538846,
+      "high_band": 0.00015993570160710688
+    },
+    {
+      "id": "length-2",
+      "hz": 349.2745309463921,
+      "centroid": 917.2787719103667,
+      "high_band": 0.1001847789685187
+    },
+    {
+      "id": "length-6",
+      "hz": 486.8783143920828,
+      "centroid": 598.6765759035102,
+      "high_band": 0.018561625105624056
+    },
+    {
+      "id": "no-kinetic-head",
+      "hz": 457.2706402445569,
+      "centroid": 1461.1393551374179,
+      "high_band": 0.06591021645437864
+    },
+    {
+      "id": "no-contraction",
+      "hz": 336.2103669378584,
+      "centroid": 340.4197741672674,
+      "high_band": 2.752318144829012e-05
+    }
+  ]
+}
