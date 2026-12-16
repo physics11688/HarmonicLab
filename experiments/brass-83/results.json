@@ -1,0 +1,726 @@
+{
+  "cases": [
+    {
+      "case": 0,
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "pre": 0.12,
+        "frames": true,
+        "frameRate": 100,
+        "foundation": 550,
+        "contraction": 0.12,
+        "centerActivation": 0.35,
+        "fiberAngle": 0.35
+      },
+      "cfd_verification": {
+        "steps": 421,
+        "seconds": 2e-05,
+        "fluid_cells": 216,
+        "max_speed_m_s": 1.6601589664217418,
+        "exit_flow_m3_s": 1.4175775962995285e-06,
+        "mean_exit_flow_m3_s": 6.641981724261386e-07,
+        "mass_residual_kg": 1.2185565957385178e-24,
+        "mass_relative_residual": 4.897105660600398e-16,
+        "min_pressure_Pa": 33.84662902740673,
+        "max_pressure_Pa": 248.1607494911861
+      },
+      "reduced_solid": {
+        "diagnostics": {
+          "maxContinuity": 6.760547146395895e-21,
+          "contacts": 41298,
+          "maxDisplacement": 0.0013825405417081456,
+          "maxVelocity": 0.2352010489119349,
+          "peakPressure": 6.8646855391488115,
+          "minGap": -8.42744951687879e-06,
+          "regularizedFraction": 0,
+          "elasticEnergy": 3.797901885353094e-05,
+          "peakArea": 5.712798294904277e-06,
+          "meanArea": 5.663434371836198e-06,
+          "maxSideGap": 0,
+          "maxSealFlow": 0,
+          "closedStrips": 0,
+          "maxVolumeError": 0.03741903731553342,
+          "volumeRmsError": 0.0101148338910474,
+          "minVolumeRatio": 0.9625809626844666,
+          "apertureWidth": 0.005279999999999999,
+          "contractedWidth": 0.01584,
+          "referenceThickness": 0.003,
+          "preparedThickness": 0.0034090909090909094,
+          "activeStrain": true,
+          "centerActivation": 0.35,
+          "fiberAngle": 0.35,
+          "cfdTraction": false,
+          "tetrahedra": 432,
+          "workFluid": 3.924419418636657e-09,
+          "workSupportLoss": 7.07514965089784e-11,
+          "workContactLoss": 3.833568152457007e-14,
+          "workBore": 7.53656837081694e-07,
+          "workWindow": 0.18000000000005553,
+          "meanKinetic": 2.5949436237349964e-12,
+          "meanElastic": 0.0002892875935156513,
+          "kineticStart": 7.105232115582689e-12,
+          "kineticEnd": 2.8673139873917195e-13
+        },
+        "nx": 4,
+        "nz": 13,
+        "sustain_rms": 0.026326914554109827
+      },
+      "snapshot_time": 0.25,
+      "cfd": [
+        {
+          "steps": 2128,
+          "seconds": 0.00012,
+          "fluid_cells": 351,
+          "max_speed_m_s": 61.44339981601761,
+          "exit_flow_m3_s": 1.534474402212137e-05,
+          "mean_exit_flow_m3_s": 1.3494367755445588e-05,
+          "mass_residual_kg": 3.777242719040974e-24,
+          "mass_relative_residual": 4.546953895277003e-16,
+          "min_pressure_Pa": -4747.20125554471,
+          "max_pressure_Pa": 9549.452309943785,
+          "resolution": [
+            12,
+            20,
+            24
+          ],
+          "cell_size_mm": [
+            0.219485937843506,
+            0.13614927819258255,
+            0.66
+          ]
+        },
+        {
+          "steps": 3387,
+          "seconds": 0.00012,
+          "fluid_cells": 1186,
+          "max_speed_m_s": 94.76519383444887,
+          "exit_flow_m3_s": 3.5875628381385796e-05,
+          "mean_exit_flow_m3_s": 2.9634578294255003e-05,
+          "mass_residual_kg": 2.463770379186264e-24,
+          "mass_relative_residual": 2.9623890386212367e-16,
+          "min_pressure_Pa": -9349.291609382091,
+          "max_pressure_Pa": 9545.849802521747,
+          "resolution": [
+            18,
+            30,
+            36
+          ],
+          "cell_size_mm": [
+            0.14632395856233732,
+            0.0907661854617217,
+            0.44
+          ]
+        }
+      ],
+      "pressure_coefficients": [
+        null,
+        null,
+        null,
+        null,
+        [
+          -0.5978128948084572,
+          -0.5978128948084572
+        ],
+        [
+          0.22198837126376209,
+          -0.47231794921709835
+        ],
+        [
+          0.3415991440380431,
+          -0.46223848265408785
+        ],
+        [
+          -1.0388101788202324,
+          -1.0388101788202324
+        ],
+        [
+          -0.2595434870109404,
+          -0.2595434870109404
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          0.08546112531908111,
+          0.08546112531908111
+        ],
+        [
+          0.008349462438078999,
+          -0.13363937249247998
+        ],
+        [
+          -0.09236299322915208,
+          -0.09929137466376117
+        ],
+        [
+          -0.11328376536243918,
+          -0.12010743536365934
+        ],
+        [
+          -0.16808361521728452,
+          0.01980015283946499
+        ],
+        [
+          0.056858755529883724,
+          0.056858755529883724
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          0.016597391672697772,
+          0.016597391672697772
+        ],
+        [
+          0.011306835146253209,
+          0.006271901549678259
+        ],
+        [
+          0.023819459416187634,
+          0.018656186248392787
+        ],
+        [
+          -0.052424779408867125,
+          -0.05593564899313663
+        ],
+        [
+          -0.0035260822069003613,
+          -0.005339451254599708
+        ],
+        [
+          0.00031151637913577374,
+          0.00031151637913577374
+        ],
+        null,
+        null,
+        null
+      ],
+      "offline_feedback_solid": {
+        "diagnostics": {
+          "maxContinuity": 1.6659417536817977e-21,
+          "contacts": 167288,
+          "maxDisplacement": 0.0013514888084216739,
+          "maxVelocity": 0.2759784911627771,
+          "peakPressure": 7.276600079788138,
+          "minGap": -1.74286565767103e-05,
+          "regularizedFraction": 0,
+          "elasticEnergy": 3.797515793766775e-05,
+          "peakArea": 1.963608330328987e-06,
+          "meanArea": 1.9241203068569683e-06,
+          "maxSideGap": 0,
+          "maxSealFlow": 0,
+          "closedStrips": 0,
+          "maxVolumeError": 0.03439727119870817,
+          "volumeRmsError": 0.0093715130789237,
+          "minVolumeRatio": 0.9656027288012918,
+          "apertureWidth": 0.005279999999999999,
+          "contractedWidth": 0.01584,
+          "referenceThickness": 0.003,
+          "preparedThickness": 0.0034090909090909094,
+          "activeStrain": true,
+          "centerActivation": 0.35,
+          "fiberAngle": 0.35,
+          "cfdTraction": true,
+          "tetrahedra": 432,
+          "workFluid": -4.542513466118983e-08,
+          "workSupportLoss": 5.4882807844280275e-12,
+          "workContactLoss": 1.7277387411462853e-14,
+          "workBore": -4.848009599323196e-13,
+          "workWindow": 0.18000000000005553,
+          "meanKinetic": 3.343914643355239e-13,
+          "meanElastic": 0.0002599494526890593,
+          "kineticStart": 1.912384439615683e-12,
+          "kineticEnd": 2.7878699748996696e-16
+        },
+        "nx": 4,
+        "nz": 13,
+        "sustain_rms": 0.00021357793464612995
+      }
+    },
+    {
+      "case": 1,
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "pre": 0.12,
+        "frames": true,
+        "frameRate": 100,
+        "foundation": 550,
+        "contraction": 0.22,
+        "centerActivation": 0.35,
+        "fiberAngle": 0.35
+      },
+      "cfd_verification": {
+        "steps": 421,
+        "seconds": 2e-05,
+        "fluid_cells": 216,
+        "max_speed_m_s": 1.6601589664217418,
+        "exit_flow_m3_s": 1.4175775962995285e-06,
+        "mean_exit_flow_m3_s": 6.641981724261386e-07,
+        "mass_residual_kg": 1.2185565957385178e-24,
+        "mass_relative_residual": 4.897105660600398e-16,
+        "min_pressure_Pa": 33.84662902740673,
+        "max_pressure_Pa": 248.1607494911861
+      },
+      "reduced_solid": {
+        "diagnostics": {
+          "maxContinuity": 6.76592382037749e-21,
+          "contacts": 41535,
+          "maxDisplacement": 0.0017344056803380676,
+          "maxVelocity": 0.24904914602433284,
+          "peakPressure": 6.639198195986442,
+          "minGap": -9.053433123369794e-06,
+          "regularizedFraction": 0,
+          "elasticEnergy": 0.0001585140706398313,
+          "peakArea": 4.452431270515463e-06,
+          "meanArea": 4.4034742840778616e-06,
+          "maxSideGap": 0,
+          "maxSealFlow": 0,
+          "closedStrips": 0,
+          "maxVolumeError": 0.047055131212214274,
+          "volumeRmsError": 0.01332293572339828,
+          "minVolumeRatio": 0.9529448687877857,
+          "apertureWidth": 0.004679999999999999,
+          "contractedWidth": 0.014039999999999999,
+          "referenceThickness": 0.003,
+          "preparedThickness": 0.003846153846153846,
+          "activeStrain": true,
+          "centerActivation": 0.35,
+          "fiberAngle": 0.35,
+          "cfdTraction": false,
+          "tetrahedra": 432,
+          "workFluid": 1.6227129994291675e-08,
+          "workSupportLoss": 1.2824989837584249e-11,
+          "workContactLoss": 7.705218062460136e-15,
+          "workBore": 5.177118633728272e-07,
+          "workWindow": 0.18000000000005553,
+          "meanKinetic": 4.978997166386632e-13,
+          "meanElastic": 0.00039476756830718633,
+          "kineticStart": 3.2195140038862777e-12,
+          "kineticEnd": 6.254464836610626e-14
+        },
+        "nx": 4,
+        "nz": 13,
+        "sustain_rms": 0.007309235636685079
+      },
+      "snapshot_time": 0.25,
+      "cfd": [
+        {
+          "steps": 2273,
+          "seconds": 0.00012,
+          "fluid_cells": 345,
+          "max_speed_m_s": 61.41479317908604,
+          "exit_flow_m3_s": 1.2160032406769258e-05,
+          "mean_exit_flow_m3_s": 1.0692098299697194e-05,
+          "mass_residual_kg": 2.3886455774602567e-24,
+          "mass_relative_residual": 3.5545955306806056e-16,
+          "min_pressure_Pa": -4939.392356561245,
+          "max_pressure_Pa": 9526.534648574883,
+          "resolution": [
+            12,
+            20,
+            24
+          ],
+          "cell_size_mm": [
+            0.22910547088554525,
+            0.12110717036809343,
+            0.5849999999999999
+          ]
+        },
+        {
+          "steps": 3706,
+          "seconds": 0.00012,
+          "fluid_cells": 1181,
+          "max_speed_m_s": 118.17599531071514,
+          "exit_flow_m3_s": 3.851673477978045e-05,
+          "mean_exit_flow_m3_s": 2.928053235982354e-05,
+          "mass_residual_kg": 1.699597664855049e-24,
+          "mass_relative_residual": 2.4936045176632005e-16,
+          "min_pressure_Pa": -8154.328266615423,
+          "max_pressure_Pa": 9620.615077293165,
+          "resolution": [
+            18,
+            30,
+            36
+          ],
+          "cell_size_mm": [
+            0.1527369805903635,
+            0.08073811357872895,
+            0.38999999999999996
+          ]
+        }
+      ],
+      "pressure_coefficients": [
+        null,
+        null,
+        null,
+        null,
+        [
+          -0.6608738523643382,
+          -0.6608738523643382
+        ],
+        [
+          0.14209202126619605,
+          -0.44706582061804323
+        ],
+        [
+          0.011014768466761377,
+          -0.76876396802799
+        ],
+        [
+          0.9081361079595229,
+          0.9081361079595229
+        ],
+        [
+          -0.9060364740683803,
+          -0.9060364740683803
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          0.05049804583917406,
+          0.05049804583917406
+        ],
+        [
+          -0.09885308471821011,
+          0.027334372667933614
+        ],
+        [
+          -0.08770079926533195,
+          -0.10519046160915183
+        ],
+        [
+          0.0901688632318213,
+          -0.1670067157339722
+        ],
+        [
+          0.1103060789621576,
+          0.09935736670664941
+        ],
+        [
+          0.10104455705967746,
+          0.10104455705967746
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          0.023922758406774394,
+          0.023922758406774394
+        ],
+        [
+          0.020965109853971826,
+          0.012631487714297266
+        ],
+        [
+          0.036581507281921395,
+          0.031416861893925646
+        ],
+        [
+          0.020196082769335925,
+          -0.08343414082812177
+        ],
+        [
+          -0.010553468262557484,
+          -0.02594672930236192
+        ],
+        [
+          -0.01704564663259301,
+          -0.01704564663259301
+        ],
+        null,
+        null,
+        null
+      ],
+      "offline_feedback_solid": {
+        "diagnostics": {
+          "maxContinuity": 1.6808310047077522e-21,
+          "contacts": 126103,
+          "maxDisplacement": 0.00173856722241106,
+          "maxVelocity": 0.23013200559258956,
+          "peakPressure": 6.029294851779282,
+          "minGap": -1.847095337605409e-05,
+          "regularizedFraction": 0,
+          "elasticEnergy": 0.00015851447095367038,
+          "peakArea": 1.8037313298407704e-06,
+          "meanArea": 1.769588654770553e-06,
+          "maxSideGap": 0,
+          "maxSealFlow": 0,
+          "closedStrips": 0,
+          "maxVolumeError": 0.045586570945547744,
+          "volumeRmsError": 0.012824713185009213,
+          "minVolumeRatio": 0.9544134290544523,
+          "apertureWidth": 0.004679999999999999,
+          "contractedWidth": 0.014039999999999999,
+          "referenceThickness": 0.003,
+          "preparedThickness": 0.003846153846153846,
+          "activeStrain": true,
+          "centerActivation": 0.35,
+          "fiberAngle": 0.35,
+          "cfdTraction": true,
+          "tetrahedra": 432,
+          "workFluid": 3.3934800335486816e-08,
+          "workSupportLoss": 3.92131384746465e-11,
+          "workContactLoss": 9.218792800113102e-14,
+          "workBore": 7.168186905455006e-09,
+          "workWindow": 0.18000000000005553,
+          "meanKinetic": 2.436533828857344e-12,
+          "meanElastic": 0.00037471495726147316,
+          "kineticStart": 3.0291741474523716e-11,
+          "kineticEnd": 2.7807994712845633e-14
+        },
+        "nx": 4,
+        "nz": 13,
+        "sustain_rms": 0.00047733125403047043
+      }
+    },
+    {
+      "case": 2,
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "pre": 0.12,
+        "frames": true,
+        "frameRate": 100,
+        "foundation": 550,
+        "contraction": 0.32,
+        "centerActivation": 0.2,
+        "fiberAngle": 0.55
+      },
+      "cfd_verification": {
+        "steps": 421,
+        "seconds": 2e-05,
+        "fluid_cells": 216,
+        "max_speed_m_s": 1.6601589664217418,
+        "exit_flow_m3_s": 1.4175775962995285e-06,
+        "mean_exit_flow_m3_s": 6.641981724261386e-07,
+        "mass_residual_kg": 1.2185565957385178e-24,
+        "mass_relative_residual": 4.897105660600398e-16,
+        "min_pressure_Pa": 33.84662902740673,
+        "max_pressure_Pa": 248.1607494911861
+      },
+      "reduced_solid": {
+        "diagnostics": {
+          "maxContinuity": 6.7729548555841906e-21,
+          "contacts": 42732,
+          "maxDisplacement": 0.002531931886415449,
+          "maxVelocity": 0.26902010083907263,
+          "peakPressure": 7.000612361729488,
+          "minGap": -1.1067393275309827e-05,
+          "regularizedFraction": 0,
+          "elasticEnergy": 0.0006456189633504736,
+          "peakArea": 3.661743960329142e-06,
+          "meanArea": 3.627725906265963e-06,
+          "maxSideGap": 0,
+          "maxSealFlow": 0,
+          "closedStrips": 0,
+          "maxVolumeError": 0.07412144426291989,
+          "volumeRmsError": 0.021740520737272732,
+          "minVolumeRatio": 0.9258785557370801,
+          "apertureWidth": 0.004079999999999999,
+          "contractedWidth": 0.012239999999999997,
+          "referenceThickness": 0.003,
+          "preparedThickness": 0.004411764705882354,
+          "activeStrain": true,
+          "centerActivation": 0.2,
+          "fiberAngle": 0.55,
+          "cfdTraction": false,
+          "tetrahedra": 432,
+          "workFluid": -2.995747333207233e-08,
+          "workSupportLoss": 2.5947081948613744e-12,
+          "workContactLoss": 1.8832117745311927e-15,
+          "workBore": 3.729811617539407e-07,
+          "workWindow": 0.18000000000005553,
+          "meanKinetic": 1.3120560087254033e-13,
+          "meanElastic": 0.00087022859919114,
+          "kineticStart": 6.504619476376577e-13,
+          "kineticEnd": 5.995509587541511e-15
+        },
+        "nx": 4,
+        "nz": 13,
+        "sustain_rms": 0.002742448335706054
+      },
+      "snapshot_time": 0.25,
+      "cfd": [
+        {
+          "steps": 2393,
+          "seconds": 0.00012,
+          "fluid_cells": 349,
+          "max_speed_m_s": 71.18123395430379,
+          "exit_flow_m3_s": 2.5624019203131565e-05,
+          "mean_exit_flow_m3_s": 2.114359658488479e-05,
+          "mass_residual_kg": 2.0534112471775355e-24,
+          "mass_relative_residual": 3.5396190440614343e-16,
+          "min_pressure_Pa": -10555.620544976566,
+          "max_pressure_Pa": 9803.215428229494,
+          "resolution": [
+            12,
+            20,
+            24
+          ],
+          "cell_size_mm": [
+            0.2364233413026328,
+            0.1148820597389456,
+            0.5099999999999999
+          ]
+        },
+        {
+          "resolution": [
+            18,
+            30,
+            36
+          ],
+          "error": "unstable CFD density"
+        }
+      ],
+      "pressure_coefficients": [
+        null,
+        null,
+        null,
+        [
+          -0.13618419786305774,
+          -0.13618419786305774
+        ],
+        [
+          -0.6142436756675022,
+          -0.6142436756675022
+        ],
+        [
+          -0.2003171646728041,
+          0.0422005792032688
+        ],
+        [
+          0.9572320117890952,
+          0.6951895142580089
+        ],
+        [
+          0.902047935531179,
+          0.933072147163206
+        ],
+        [
+          -0.9356003816790981,
+          -0.9356003816790981
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          0.07605043734174302,
+          0.07605043734174302
+        ],
+        [
+          0.07605043734174302,
+          0.06606234460281647
+        ],
+        [
+          -0.12523358794997633,
+          0.022606033404235882
+        ],
+        [
+          -0.14526144746221978,
+          -0.163852789293625
+        ],
+        [
+          0.012867215531927299,
+          0.008562240952423326
+        ],
+        [
+          0.012867215531927299,
+          0.012867215531927299
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          0.020288499144059627,
+          0.020288499144059627
+        ],
+        [
+          0.020288499144059627,
+          0.01999883930838974
+        ],
+        [
+          -0.06065120254562757,
+          0.019051968613747295
+        ],
+        [
+          0.011963446603165916,
+          0.0001197438792248125
+        ],
+        [
+          -0.013550080940400475,
+          -0.015982692257036267
+        ],
+        [
+          -0.013550080940400475,
+          -0.013550080940400475
+        ],
+        null,
+        null,
+        null
+      ],
+      "offline_feedback_solid": {
+        "diagnostics": {
+          "maxContinuity": 3.3794463925853946e-21,
+          "contacts": 82384,
+          "maxDisplacement": 0.0025343873119342917,
+          "maxVelocity": 0.2299798389901702,
+          "peakPressure": 6.583049960750314,
+          "minGap": -1.0927192841250684e-05,
+          "regularizedFraction": 0,
+          "elasticEnergy": 0.0006456187192205914,
+          "peakArea": 1.7119046969487889e-06,
+          "meanArea": 1.685780531231319e-06,
+          "maxSideGap": 0,
+          "maxSealFlow": 0,
+          "closedStrips": 0,
+          "maxVolumeError": 0.07317773905949321,
+          "volumeRmsError": 0.021436872878551,
+          "minVolumeRatio": 0.9268222609405068,
+          "apertureWidth": 0.004079999999999999,
+          "contractedWidth": 0.012239999999999997,
+          "referenceThickness": 0.003,
+          "preparedThickness": 0.004411764705882354,
+          "activeStrain": true,
+          "centerActivation": 0.2,
+          "fiberAngle": 0.55,
+          "cfdTraction": true,
+          "tetrahedra": 432,
+          "workFluid": -1.3611642068419965e-08,
+          "workSupportLoss": 5.580846735866411e-11,
+          "workContactLoss": 5.938352831698086e-15,
+          "workBore": 9.946754667366642e-08,
+          "workWindow": 0.18000000000005553,
+          "meanKinetic": 1.866799958333315e-12,
+          "meanElastic": 0.0008537762977153523,
+          "kineticStart": 5.058296327963644e-12,
+          "kineticEnd": 1.066740487513383e-12
+        },
+        "nx": 4,
+        "nz": 13,
+        "sustain_rms": 0.02032277389448063
+      }
+    }
+  ],
+  "limitations": "Prescribed ramped active strain with spatially varying fiber directions, fixed voxel snapshot CFD, one offline pressure-traction feedback iteration; not full moving-wall FSI or physiological validation. No audio published."
+}
