@@ -1,0 +1,76 @@
+name: Brass 8.6 acoustic feedback
+on:
+  push:
+    branches: [experiment-field-86]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy matplotlib
+      - run: python scripts/brass-study-86.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fits
+          path: experiments/brass-86/
+  simulate:
+    needs: fit
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fits
+          path: experiments/brass-86/
+      - run: python -m pip install numpy scipy matplotlib
+      - run: node scripts/test-distributed-bore-86.mjs
+      - run: python scripts/brass-study-86.py ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: experiments/brass-86/shard-${{ matrix.shard }}/
+  publish:
+    needs: [fit,simulate]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy matplotlib
+      - uses: actions/download-artifact@v4
+        with:
+          name: fits
+          path: experiments/brass-86/
+      - uses: actions/download-artifact@v4
+        with:
+          name: shard-0
+          path: experiments/brass-86/shard-0/
+      - uses: actions/download-artifact@v4
+        with:
+          name: shard-1
+          path: experiments/brass-86/shard-1/
+      - run: python scripts/brass-study-86.py aggregate
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add experiments/brass-86
+          git diff --cached --quiet || git commit -m "Save 8.6 acoustic feedback comparison"
+          git push origin HEAD:experiment-field-86
