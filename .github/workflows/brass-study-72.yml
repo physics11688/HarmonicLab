@@ -1,0 +1,45 @@
+name: 7.2 adaptive brass recording study
+on:
+  push:
+    branches: [dev-synthesis]
+    paths: ['scripts/brass-study-72.py','scripts/render-brass-72.mjs','.github/workflows/brass-study-72.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: brass-study-72
+  cancel-in-progress: false
+jobs:
+  study:
+    if: github.ref == 'refs/heads/dev-synthesis'
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-runner-python
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install numpy imageio-ffmpeg
+      - run: python scripts/prepare-runner-ffmpeg.py
+      - run: python -m py_compile scripts/brass-study-72.py
+      - run: node --check scripts/render-brass-72.mjs
+      - run: node scripts/test-articulation-71.mjs
+      - run: python scripts/brass-study-72.py
+      - run: npm.cmd install --no-save playwright
+      - run: npx.cmd playwright install chromium
+      - run: node scripts/test-articulation-browser.mjs
+      - run: node scripts/test-brass-study-page.mjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add experiments/brass-72
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          if ($LASTEXITCODE -ne 1) { exit $LASTEXITCODE }
+          git commit -m "Record 20 adaptive brass experiments and independent A/B audio"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          git push origin HEAD:dev-synthesis
