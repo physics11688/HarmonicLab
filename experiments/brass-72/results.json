@@ -1,0 +1,1450 @@
+{
+  "status": "complete",
+  "source": "Versilian Studios VSCO 2 CE",
+  "license": "CC0-1.0",
+  "train": [
+    "A#3",
+    "C3",
+    "C5",
+    "D4"
+  ],
+  "validation": [
+    "D#3",
+    "F4"
+  ],
+  "test": [
+    "A4",
+    "G3"
+  ],
+  "baseline_validation": 0.5430869805459302,
+  "best_validation": 0.4543705404973938,
+  "baseline_test": 0.5495399193567638,
+  "candidate_test": 0.48099590949148313,
+  "improved_on_test": true,
+  "best": {
+    "clarity": 0.85,
+    "attack": 0.0,
+    "brilliance": 0.0,
+    "tilt": -0.65,
+    "air": -0.25,
+    "phase": 0.0,
+    "noise": 0.55,
+    "pitch": 1.0,
+    "onset": 0.0,
+    "harmonicAttack": 0.0,
+    "steep": 0.0,
+    "resolution": 64
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "hypothesis": "Retain recording onset instead of compressing it",
+      "parameter": "attack",
+      "value": 0.0,
+      "score": 0.5288006705089178,
+      "accepted": true,
+      "best_score": 0.5288006705089178,
+      "config": {
+        "clarity": 0.0,
+        "attack": 0.0,
+        "brilliance": 0.35,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.5191429820079412,
+          "onset": 0.9555114450274363,
+          "envelope": 0.28846440769523235,
+          "spectrum": 0.7740740785908069,
+          "centroid": 0.08157581722835132,
+          "residual": 0.022711708538289143,
+          "stability": 0.1845521018426268
+        },
+        {
+          "id": "clip03",
+          "score": 0.37207079446758284,
+          "onset": 0.41773520069997866,
+          "envelope": 0.22833673001941668,
+          "spectrum": 0.7122809474679392,
+          "centroid": 0.04959893229003861,
+          "residual": 0.09115996235258583,
+          "stability": 0.07944529569204513
+        },
+        {
+          "id": "clip10",
+          "score": 0.6116057046410013,
+          "onset": 1.6094379124341005,
+          "envelope": 0.3370732502655357,
+          "spectrum": 0.6160029565977456,
+          "centroid": 0.047321697072348116,
+          "residual": 0.020904567069022884,
+          "stability": 0.1913188049474953
+        },
+        {
+          "id": "clip11",
+          "score": 0.6123832009191458,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19454393448300697,
+          "spectrum": 0.967339316991872,
+          "centroid": 0.01771200586578395,
+          "residual": 0.028835321516903156,
+          "stability": 0.08201699431864631
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "hypothesis": "Maximize onset compression",
+      "parameter": "attack",
+      "value": 1.0,
+      "score": 0.5529044507298742,
+      "accepted": false,
+      "best_score": 0.5288006705089178,
+      "config": {
+        "clarity": 0.0,
+        "attack": 1.0,
+        "brilliance": 0.35,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.523757473829459,
+          "onset": 0.9555114450274363,
+          "envelope": 0.3041239903859738,
+          "spectrum": 0.7760972023360192,
+          "centroid": 0.08133348164243613,
+          "residual": 0.022899851183024,
+          "stability": 0.1859225269826944
+        },
+        {
+          "id": "clip03",
+          "score": 0.41246707252003845,
+          "onset": 0.578077850775158,
+          "envelope": 0.25120679649631367,
+          "spectrum": 0.7215383449218622,
+          "centroid": 0.04984801410038922,
+          "residual": 0.0945340059694422,
+          "stability": 0.07351263875496902
+        },
+        {
+          "id": "clip10",
+          "score": 0.6276769294301464,
+          "onset": 1.6094379124341005,
+          "envelope": 0.4004429237107013,
+          "spectrum": 0.616789765869828,
+          "centroid": 0.046977519164931036,
+          "residual": 0.021102212763801375,
+          "stability": 0.1914835784123244
+        },
+        {
+          "id": "clip11",
+          "score": 0.6477163271398529,
+          "onset": 1.4604023332736122,
+          "envelope": 0.21912220731969734,
+          "spectrum": 0.9689073010910031,
+          "centroid": 0.017758813908272202,
+          "residual": 0.029478244852038538,
+          "stability": 0.08261824764233636
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "hypothesis": "Avoid extra strong-layer mixing",
+      "parameter": "brilliance",
+      "value": 0.0,
+      "score": 0.5055516421212204,
+      "accepted": true,
+      "best_score": 0.5055516421212204,
+      "config": {
+        "clarity": 0.0,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.46299616193650195,
+          "onset": 0.9555114450274363,
+          "envelope": 0.2883074245298776,
+          "spectrum": 0.600866939264904,
+          "centroid": 0.05811654793642083,
+          "residual": 0.02247450566651068,
+          "stability": 0.1607958973392491
+        },
+        {
+          "id": "clip03",
+          "score": 0.37207079446758284,
+          "onset": 0.41773520069997866,
+          "envelope": 0.22833673001941668,
+          "spectrum": 0.7122809474679392,
+          "centroid": 0.04959893229003861,
+          "residual": 0.09115996235258583,
+          "stability": 0.07944529569204513
+        },
+        {
+          "id": "clip10",
+          "score": 0.574756411161651,
+          "onset": 1.6094379124341005,
+          "envelope": 0.33645464882580917,
+          "spectrum": 0.49039205062183105,
+          "centroid": 0.053553984768551444,
+          "residual": 0.021013714195914336,
+          "stability": 0.19608165653707382
+        },
+        {
+          "id": "clip11",
+          "score": 0.6123832009191458,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19454393448300697,
+          "spectrum": 0.967339316991872,
+          "centroid": 0.01771200586578395,
+          "residual": 0.028835321516903156,
+          "stability": 0.08201699431864631
+        }
+      ]
+    },
+    {
+      "iteration": 4,
+      "hypothesis": "Test strong-layer emphasis",
+      "parameter": "brilliance",
+      "value": 0.75,
+      "score": 0.5543694718214202,
+      "accepted": false,
+      "best_score": 0.5055516421212204,
+      "config": {
+        "clarity": 0.0,
+        "attack": 0.0,
+        "brilliance": 0.75,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.5718678756627962,
+          "onset": 0.9555114450274363,
+          "envelope": 0.28850384105871235,
+          "spectrum": 0.9342759543987772,
+          "centroid": 0.11561484283430108,
+          "residual": 0.023003565361158995,
+          "stability": 0.20093451183307579
+        },
+        {
+          "id": "clip03",
+          "score": 0.37207079446758284,
+          "onset": 0.41773520069997866,
+          "envelope": 0.22833673001941668,
+          "spectrum": 0.7122809474679392,
+          "centroid": 0.04959893229003861,
+          "residual": 0.09115996235258583,
+          "stability": 0.07944529569204513
+        },
+        {
+          "id": "clip10",
+          "score": 0.661156016236156,
+          "onset": 1.6094379124341005,
+          "envelope": 0.33755441410363923,
+          "spectrum": 0.7822701630605475,
+          "centroid": 0.04129949629227219,
+          "residual": 0.020762882200195086,
+          "stability": 0.19348820681360165
+        },
+        {
+          "id": "clip11",
+          "score": 0.6123832009191458,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19454393448300697,
+          "spectrum": 0.967339316991872,
+          "centroid": 0.01771200586578395,
+          "residual": 0.028835321516903156,
+          "stability": 0.08201699431864631
+        }
+      ]
+    },
+    {
+      "iteration": 5,
+      "hypothesis": "Regularize steady spectral variation",
+      "parameter": "clarity",
+      "value": 0.45,
+      "score": 0.5008384626083168,
+      "accepted": true,
+      "best_score": 0.5008384626083168,
+      "config": {
+        "clarity": 0.45,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.4597451511394266,
+          "onset": 0.9555114450274363,
+          "envelope": 0.28890955923481676,
+          "spectrum": 0.587346355961494,
+          "centroid": 0.05741301554520208,
+          "residual": 0.022777216235018806,
+          "stability": 0.17015963686187177
+        },
+        {
+          "id": "clip03",
+          "score": 0.3719681414990385,
+          "onset": 0.41773520069997866,
+          "envelope": 0.22846069331686478,
+          "spectrum": 0.7112994661201,
+          "centroid": 0.04888147493354464,
+          "residual": 0.0914782361598929,
+          "stability": 0.08222763984600222
+        },
+        {
+          "id": "clip10",
+          "score": 0.562490163186678,
+          "onset": 1.6094379124341005,
+          "envelope": 0.3363180017101211,
+          "spectrum": 0.45588394137691324,
+          "centroid": 0.05378314203882895,
+          "residual": 0.02108933625966789,
+          "stability": 0.17063844581194076
+        },
+        {
+          "id": "clip11",
+          "score": 0.6091503946081241,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19479370239310584,
+          "spectrum": 0.952087123560603,
+          "centroid": 0.01762589662556729,
+          "residual": 0.02903708022020912,
+          "stability": 0.09900217781342122
+        }
+      ]
+    },
+    {
+      "iteration": 6,
+      "hypothesis": "Test stronger stability",
+      "parameter": "clarity",
+      "value": 0.85,
+      "score": 0.4965571827552498,
+      "accepted": true,
+      "best_score": 0.4965571827552498,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.4567771819139506,
+          "onset": 0.9555114450274363,
+          "envelope": 0.28874782077486644,
+          "spectrum": 0.5759678679447029,
+          "centroid": 0.05689207585683248,
+          "residual": 0.023003068211258394,
+          "stability": 0.17710852839744334
+        },
+        {
+          "id": "clip03",
+          "score": 0.3716852877895884,
+          "onset": 0.41773520069997866,
+          "envelope": 0.22753388482037118,
+          "spectrum": 0.7106338298408983,
+          "centroid": 0.04834663677228915,
+          "residual": 0.09171420913948407,
+          "stability": 0.08468530839386912
+        },
+        {
+          "id": "clip10",
+          "score": 0.5513615930773648,
+          "onset": 1.6094379124341005,
+          "envelope": 0.3363870850134108,
+          "spectrum": 0.42426464792390955,
+          "centroid": 0.05395528041961456,
+          "residual": 0.02114594170692108,
+          "stability": 0.14821828386718225
+        },
+        {
+          "id": "clip11",
+          "score": 0.6064046682400954,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19493294346186335,
+          "spectrum": 0.9381993154018269,
+          "centroid": 0.017561877399508652,
+          "residual": 0.029188204991506272,
+          "stability": 0.11741382284239801
+        }
+      ]
+    },
+    {
+      "iteration": 7,
+      "hypothesis": "Reanalyze training recordings on finer temporal grid",
+      "parameter": "resolution",
+      "value": 192,
+      "score": 0.5232898745401976,
+      "accepted": false,
+      "best_score": 0.4965571827552498,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 192
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.6566515938871331,
+          "onset": 1.8718021769015913,
+          "envelope": 0.3446158005140925,
+          "spectrum": 0.5957610189843027,
+          "centroid": 0.0687168070242705,
+          "residual": 0.02131677204710012,
+          "stability": 0.11917952102721759
+        },
+        {
+          "id": "clip03",
+          "score": 0.39521925690150655,
+          "onset": 0.6690496289808848,
+          "envelope": 0.20571768817411817,
+          "spectrum": 0.6517609014570486,
+          "centroid": 0.033820431181211315,
+          "residual": 0.07215876907021071,
+          "stability": 0.07543583768398078
+        },
+        {
+          "id": "clip10",
+          "score": 0.41291084140792284,
+          "onset": 0.9162907318741553,
+          "envelope": 0.28697264201643,
+          "spectrum": 0.4463047504764873,
+          "centroid": 0.05493146148997031,
+          "residual": 0.02000143389652522,
+          "stability": 0.226998075930688
+        },
+        {
+          "id": "clip11",
+          "score": 0.628377805964228,
+          "onset": 1.7227665977411033,
+          "envelope": 0.18084353329558703,
+          "spectrum": 0.7609746772823827,
+          "centroid": 0.016284255713903833,
+          "residual": 0.02090221797832863,
+          "stability": 0.0950014398350757
+        }
+      ]
+    },
+    {
+      "iteration": 8,
+      "hypothesis": "Test higher time resolution with short analysis windows",
+      "parameter": "resolution",
+      "value": 320,
+      "score": 0.6500965569352526,
+      "accepted": false,
+      "best_score": 0.4965571827552498,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 320
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.8029716458718595,
+          "onset": 2.5649493574615367,
+          "envelope": 0.36554662969353,
+          "spectrum": 0.5994054872476826,
+          "centroid": 0.06430585736522783,
+          "residual": 0.02308248328879601,
+          "stability": 0.14148931731576658
+        },
+        {
+          "id": "clip03",
+          "score": 0.7126248660688496,
+          "onset": 2.327277705584417,
+          "envelope": 0.21164197336781343,
+          "spectrum": 0.6042144497818493,
+          "centroid": 0.03563002186314771,
+          "residual": 0.047479938566301574,
+          "stability": 0.07827332128894107
+        },
+        {
+          "id": "clip10",
+          "score": 0.40134813249385254,
+          "onset": 0.9162907318741551,
+          "envelope": 0.344809046452625,
+          "spectrum": 0.38101334425899236,
+          "centroid": 0.05734275063480288,
+          "residual": 0.0212180592245337,
+          "stability": 0.13677455630462892
+        },
+        {
+          "id": "clip11",
+          "score": 0.6834415833064487,
+          "onset": 1.9459101490553132,
+          "envelope": 0.1874698889018912,
+          "spectrum": 0.7890062759019203,
+          "centroid": 0.01563690898801257,
+          "residual": 0.026448639462030975,
+          "stability": 0.09523812854511221
+        }
+      ]
+    },
+    {
+      "iteration": 9,
+      "hypothesis": "Regularize relative harmonic phases",
+      "parameter": "phase",
+      "value": 0.65,
+      "score": 0.4967006676690495,
+      "accepted": false,
+      "best_score": 0.4965571827552498,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.65,
+        "noise": 1.0,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.4569072188862227,
+          "onset": 0.9555114450274363,
+          "envelope": 0.2888469358766102,
+          "spectrum": 0.5766076101165579,
+          "centroid": 0.056888302737061414,
+          "residual": 0.022957170456138078,
+          "stability": 0.1760039309159864
+        },
+        {
+          "id": "clip03",
+          "score": 0.37162050548124415,
+          "onset": 0.41773520069997866,
+          "envelope": 0.22733589220750586,
+          "spectrum": 0.7107873943407552,
+          "centroid": 0.04834801342117038,
+          "residual": 0.09176498912732456,
+          "stability": 0.08381464613971994
+        },
+        {
+          "id": "clip10",
+          "score": 0.5517144883680926,
+          "onset": 1.6094379124341005,
+          "envelope": 0.3364310811193379,
+          "spectrum": 0.42438425726747603,
+          "centroid": 0.05395125160836486,
+          "residual": 0.021111110525253253,
+          "stability": 0.15233866627952872
+        },
+        {
+          "id": "clip11",
+          "score": 0.6065604579406386,
+          "onset": 1.3173014896329391,
+          "envelope": 0.1948575973902894,
+          "spectrum": 0.9386008784175364,
+          "centroid": 0.0175618017130718,
+          "residual": 0.02931664076377911,
+          "stability": 0.11800758550169295
+        }
+      ]
+    },
+    {
+      "iteration": 10,
+      "hypothesis": "Reduce measured pitch fluctuations",
+      "parameter": "pitch",
+      "value": 0.55,
+      "score": 0.4990100775948893,
+      "accepted": false,
+      "best_score": 0.4965571827552498,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.0,
+        "pitch": 0.55,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.46064807638363314,
+          "onset": 0.9555114450274363,
+          "envelope": 0.2944541754382102,
+          "spectrum": 0.5866306814859114,
+          "centroid": 0.05667733234780009,
+          "residual": 0.02299293192250096,
+          "stability": 0.1673444792513646
+        },
+        {
+          "id": "clip03",
+          "score": 0.3882031154205662,
+          "onset": 0.41773520069997866,
+          "envelope": 0.2538515819196377,
+          "spectrum": 0.7391698615584571,
+          "centroid": 0.049574726729206924,
+          "residual": 0.11095260286269941,
+          "stability": 0.08217737927334375
+        },
+        {
+          "id": "clip10",
+          "score": 0.5544972955557669,
+          "onset": 1.6094379124341005,
+          "envelope": 0.33486503939374335,
+          "spectrum": 0.4330949553285201,
+          "centroid": 0.054533232088247875,
+          "residual": 0.02228707331596691,
+          "stability": 0.15786817219243549
+        },
+        {
+          "id": "clip11",
+          "score": 0.592691823019591,
+          "onset": 1.2527629684953678,
+          "envelope": 0.19667949052414813,
+          "spectrum": 0.9393651503156794,
+          "centroid": 0.01719218788019694,
+          "residual": 0.03151562637241971,
+          "stability": 0.0943589443843391
+        }
+      ]
+    },
+    {
+      "iteration": 11,
+      "hypothesis": "Reduce broadband residual",
+      "parameter": "noise",
+      "value": 0.55,
+      "score": 0.4876671815370235,
+      "accepted": true,
+      "best_score": 0.4876671815370235,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.4498948707781467,
+          "onset": 0.9555114450274363,
+          "envelope": 0.28873384823838316,
+          "spectrum": 0.5547947564431396,
+          "centroid": 0.05606175022827203,
+          "residual": 0.023370512571329872,
+          "stability": 0.1708230575259312
+        },
+        {
+          "id": "clip03",
+          "score": 0.3713162044971511,
+          "onset": 0.41773520069997866,
+          "envelope": 0.22775505174784177,
+          "spectrum": 0.7098673523443711,
+          "centroid": 0.04747801005770811,
+          "residual": 0.09209186656646173,
+          "stability": 0.08287339624837457
+        },
+        {
+          "id": "clip10",
+          "score": 0.5330051303060895,
+          "onset": 1.6094379124341005,
+          "envelope": 0.3363231060147999,
+          "spectrum": 0.36487368142211063,
+          "centroid": 0.05424046019814429,
+          "residual": 0.02123883891706213,
+          "stability": 0.14076943933789485
+        },
+        {
+          "id": "clip11",
+          "score": 0.5964525205667065,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19491582487972958,
+          "spectrum": 0.9053987144702121,
+          "centroid": 0.01745849299009626,
+          "residual": 0.02943675392257854,
+          "stability": 0.11586728314559569
+        }
+      ]
+    },
+    {
+      "iteration": 12,
+      "hypothesis": "Restore breath and residual energy",
+      "parameter": "noise",
+      "value": 1.45,
+      "score": 0.5075916380589762,
+      "accepted": false,
+      "best_score": 0.4876671815370235,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.0,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 1.45,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.46519125502669056,
+          "onset": 0.9555114450274363,
+          "envelope": 0.2888256613690484,
+          "spectrum": 0.6033184284496419,
+          "centroid": 0.05825462008522305,
+          "residual": 0.022415309883441713,
+          "stability": 0.1784054919235751
+        },
+        {
+          "id": "clip03",
+          "score": 0.3724438032598482,
+          "onset": 0.41773520069997866,
+          "envelope": 0.22746233667485358,
+          "spectrum": 0.7124805996022404,
+          "centroid": 0.049739299282028526,
+          "residual": 0.09109753315233013,
+          "stability": 0.08641005541119193
+        },
+        {
+          "id": "clip10",
+          "score": 0.577114601173115,
+          "onset": 1.6094379124341005,
+          "envelope": 0.33652109326548957,
+          "spectrum": 0.4964688470764501,
+          "centroid": 0.053509315395242125,
+          "residual": 0.02099894850447013,
+          "stability": 0.20306984759503788
+        },
+        {
+          "id": "clip11",
+          "score": 0.6156168927762513,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19505301899164482,
+          "spectrum": 0.9700060975730537,
+          "centroid": 0.01772887745465769,
+          "residual": 0.02879593856005209,
+          "stability": 0.11278570256488751
+        }
+      ]
+    },
+    {
+      "iteration": 13,
+      "hypothesis": "Increase upper harmonic balance",
+      "parameter": "tilt",
+      "value": 0.65,
+      "score": 0.5220614415140012,
+      "accepted": false,
+      "best_score": 0.4876671815370235,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": 0.65,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.529786034752588,
+          "onset": 1.1786549963416462,
+          "envelope": 0.303571276006893,
+          "spectrum": 0.6519820026444886,
+          "centroid": 0.07999188041908559,
+          "residual": 0.023881516791749234,
+          "stability": 0.1703641851719892
+        },
+        {
+          "id": "clip03",
+          "score": 0.38520258882480163,
+          "onset": 0.3462762367178338,
+          "envelope": 0.2187092776021052,
+          "spectrum": 0.7963633873848198,
+          "centroid": 0.09864679344313156,
+          "residual": 0.0847679356858051,
+          "stability": 0.08184975126018822
+        },
+        {
+          "id": "clip10",
+          "score": 0.5355202489145541,
+          "onset": 1.6094379124341005,
+          "envelope": 0.3480740446523743,
+          "spectrum": 0.3669534763365629,
+          "centroid": 0.041909404393177,
+          "residual": 0.02099522621459877,
+          "stability": 0.14350039944345194
+        },
+        {
+          "id": "clip11",
+          "score": 0.6377368935640615,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19777071330745563,
+          "spectrum": 1.030925787038397,
+          "centroid": 0.049250008485901386,
+          "residual": 0.02937108959271604,
+          "stability": 0.11237798174729159
+        }
+      ]
+    },
+    {
+      "iteration": 14,
+      "hypothesis": "Reduce excessive upper harmonic balance",
+      "parameter": "tilt",
+      "value": -0.65,
+      "score": 0.45880794634708927,
+      "accepted": true,
+      "best_score": 0.45880794634708927,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": -0.65,
+        "air": 0.0,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.3852113218192935,
+          "onset": 0.7731898882334818,
+          "envelope": 0.27804642975030164,
+          "spectrum": 0.47479936666236594,
+          "centroid": 0.03692071581880212,
+          "residual": 0.023421818414622896,
+          "stability": 0.1756429169777995
+        },
+        {
+          "id": "clip03",
+          "score": 0.37655377903545706,
+          "onset": 0.578077850775158,
+          "envelope": 0.23889332705666275,
+          "spectrum": 0.6188247400817922,
+          "centroid": 0.018329433434759426,
+          "residual": 0.09874945608941318,
+          "stability": 0.08437736722053552
+        },
+        {
+          "id": "clip10",
+          "score": 0.5385230410776347,
+          "onset": 1.6094379124341005,
+          "envelope": 0.32797290534571805,
+          "spectrum": 0.38716014510680186,
+          "centroid": 0.06444403403631284,
+          "residual": 0.021435753940005364,
+          "stability": 0.13922805030950383
+        },
+        {
+          "id": "clip11",
+          "score": 0.5349436434559718,
+          "onset": 1.192138346678933,
+          "envelope": 0.1914837775623043,
+          "spectrum": 0.7861025662479736,
+          "centroid": 0.01795482173188936,
+          "residual": 0.02952329973790473,
+          "stability": 0.11739373602247063
+        }
+      ]
+    },
+    {
+      "iteration": 15,
+      "hypothesis": "Test localized presence around 3.5 kHz",
+      "parameter": "air",
+      "value": 0.25,
+      "score": 0.4803800802080989,
+      "accepted": false,
+      "best_score": 0.45880794634708927,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": -0.65,
+        "air": 0.25,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.431948972742047,
+          "onset": 0.9555114450274363,
+          "envelope": 0.2804409864693144,
+          "spectrum": 0.5058072957598632,
+          "centroid": 0.04207511545148329,
+          "residual": 0.023420134976005102,
+          "stability": 0.17373635630564624
+        },
+        {
+          "id": "clip03",
+          "score": 0.38990012755054176,
+          "onset": 0.578077850775158,
+          "envelope": 0.23657340393319237,
+          "spectrum": 0.6640353482157911,
+          "centroid": 0.025347318411606482,
+          "residual": 0.0953984485429497,
+          "stability": 0.08321315287457154
+        },
+        {
+          "id": "clip10",
+          "score": 0.5368400129510605,
+          "onset": 1.6094379124341005,
+          "envelope": 0.3333772397623066,
+          "spectrum": 0.37898067484436976,
+          "centroid": 0.05778169354005963,
+          "residual": 0.02130035139586617,
+          "stability": 0.14050963148875797
+        },
+        {
+          "id": "clip11",
+          "score": 0.5628312075887465,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19429192370513015,
+          "spectrum": 0.7959364721709421,
+          "centroid": 0.009730615114115814,
+          "residual": 0.02947875058594045,
+          "stability": 0.11777359038981863
+        }
+      ]
+    },
+    {
+      "iteration": 16,
+      "hypothesis": "Test reducing presence",
+      "parameter": "air",
+      "value": -0.25,
+      "score": 0.4543705404973938,
+      "accepted": true,
+      "best_score": 0.4543705404973938,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": -0.65,
+        "air": -0.25,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.3771415524817611,
+          "onset": 0.7731898882334818,
+          "envelope": 0.2757903403887654,
+          "spectrum": 0.450706499978384,
+          "centroid": 0.032367402059284414,
+          "residual": 0.02342201152481276,
+          "stability": 0.17800864898758395
+        },
+        {
+          "id": "clip03",
+          "score": 0.3648784147326546,
+          "onset": 0.578077850775158,
+          "envelope": 0.2410757494768625,
+          "spectrum": 0.5746114888710321,
+          "centroid": 0.025721444389918437,
+          "residual": 0.10168627091346075,
+          "stability": 0.08549127719461838
+        },
+        {
+          "id": "clip10",
+          "score": 0.541518832394791,
+          "onset": 1.6094379124341005,
+          "envelope": 0.32247683192847665,
+          "spectrum": 0.40010569596728207,
+          "centroid": 0.0701344328866035,
+          "residual": 0.02154531808187059,
+          "stability": 0.1380132132115513
+        },
+        {
+          "id": "clip11",
+          "score": 0.5339433623803684,
+          "onset": 1.192138346678933,
+          "envelope": 0.19003444164709074,
+          "spectrum": 0.7788265149911756,
+          "centroid": 0.031551673975987064,
+          "residual": 0.02956481015358279,
+          "stability": 0.11982133301785405
+        }
+      ]
+    },
+    {
+      "iteration": 17,
+      "hypothesis": "Emphasize early envelope without changing duration",
+      "parameter": "onset",
+      "value": 0.55,
+      "score": 0.8537758586633736,
+      "accepted": false,
+      "best_score": 0.4543705404973938,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": -0.65,
+        "air": -0.25,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.55,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.7656499097549377,
+          "onset": 2.5649493574615367,
+          "envelope": 0.40223591357001565,
+          "spectrum": 0.44622079113151153,
+          "centroid": 0.03132189232204429,
+          "residual": 0.02335979499199863,
+          "stability": 0.17800864898758362
+        },
+        {
+          "id": "clip03",
+          "score": 1.032804358557459,
+          "onset": 3.713572066704308,
+          "envelope": 0.4006446829909605,
+          "spectrum": 0.5777757164261563,
+          "centroid": 0.025549584554696015,
+          "residual": 0.10172340394354926,
+          "stability": 0.0854912771969919
+        },
+        {
+          "id": "clip10",
+          "score": 0.6197895201485064,
+          "onset": 1.6094379124341005,
+          "envelope": 0.6238990260778418,
+          "spectrum": 0.4100193572867087,
+          "centroid": 0.06964792261867762,
+          "residual": 0.021407876046389007,
+          "stability": 0.1380132132115501
+        },
+        {
+          "id": "clip11",
+          "score": 0.9968596461925912,
+          "onset": 3.332204510175204,
+          "envelope": 0.3424397045496658,
+          "spectrum": 0.7683143267705875,
+          "centroid": 0.03314588638590799,
+          "residual": 0.029550257762961562,
+          "stability": 0.11711549357526266
+        }
+      ]
+    },
+    {
+      "iteration": 18,
+      "hypothesis": "Emphasize early higher harmonics",
+      "parameter": "harmonicAttack",
+      "value": 0.8,
+      "score": 0.583570316673333,
+      "accepted": false,
+      "best_score": 0.4543705404973938,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": -0.65,
+        "air": -0.25,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.8,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.42112702256076084,
+          "onset": 0.9555114450274363,
+          "envelope": 0.289558623565387,
+          "spectrum": 0.46273831981600716,
+          "centroid": 0.03709616401834553,
+          "residual": 0.023377555242951865,
+          "stability": 0.17800864898758362
+        },
+        {
+          "id": "clip03",
+          "score": 0.8001359498225052,
+          "onset": 2.6149597780361984,
+          "envelope": 0.2790142208887509,
+          "spectrum": 0.6393011603013917,
+          "centroid": 0.019521239422091267,
+          "residual": 0.09648161561139783,
+          "stability": 0.08549127719461831
+        },
+        {
+          "id": "clip10",
+          "score": 0.5424047972142504,
+          "onset": 1.6094379124341005,
+          "envelope": 0.33554626812135546,
+          "spectrum": 0.39353673291665475,
+          "centroid": 0.06608253492746659,
+          "residual": 0.02147177784642651,
+          "stability": 0.13801321321155124
+        },
+        {
+          "id": "clip11",
+          "score": 0.5706134970958152,
+          "onset": 1.3173014896329391,
+          "envelope": 0.19640879683836418,
+          "spectrum": 0.8143227541594819,
+          "centroid": 0.025540520585240912,
+          "residual": 0.029513655042101173,
+          "stability": 0.11982130033480361
+        }
+      ]
+    },
+    {
+      "iteration": 19,
+      "hypothesis": "Weak nonlinear waveform-shape experiment",
+      "parameter": "steep",
+      "value": 0.16,
+      "score": 0.45593577690384623,
+      "accepted": false,
+      "best_score": 0.4543705404973938,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": -0.65,
+        "air": -0.25,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.16,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.3771218676555981,
+          "onset": 0.7731898882334818,
+          "envelope": 0.27581677067761556,
+          "spectrum": 0.4506039328227162,
+          "centroid": 0.03241100378416333,
+          "residual": 0.02342138101158624,
+          "stability": 0.17801084717863486
+        },
+        {
+          "id": "clip03",
+          "score": 0.3649567050236982,
+          "onset": 0.578077850775158,
+          "envelope": 0.24107514624988904,
+          "spectrum": 0.5748382821963215,
+          "centroid": 0.02540785140819307,
+          "residual": 0.10150451503123678,
+          "stability": 0.08622986505514474
+        },
+        {
+          "id": "clip10",
+          "score": 0.5424910349883307,
+          "onset": 1.6094379124341005,
+          "envelope": 0.32280651991700565,
+          "spectrum": 0.4038595899426733,
+          "centroid": 0.0701477957224998,
+          "residual": 0.021545353785995668,
+          "stability": 0.13484352577676906
+        },
+        {
+          "id": "clip11",
+          "score": 0.5391734999477579,
+          "onset": 1.192138346678933,
+          "envelope": 0.189925951900176,
+          "spectrum": 0.7994896589414698,
+          "centroid": 0.029903342771511188,
+          "residual": 0.029567026712402723,
+          "stability": 0.10946111565206573
+        }
+      ]
+    },
+    {
+      "iteration": 20,
+      "hypothesis": "Refine tilt toward baseline using previous results",
+      "parameter": "tilt",
+      "value": -0.325,
+      "score": 0.4720138340108941,
+      "accepted": false,
+      "best_score": 0.4543705404973938,
+      "config": {
+        "clarity": 0.85,
+        "attack": 0.0,
+        "brilliance": 0.0,
+        "tilt": -0.325,
+        "air": -0.25,
+        "phase": 0.0,
+        "noise": 0.55,
+        "pitch": 1.0,
+        "onset": 0.0,
+        "harmonicAttack": 0.0,
+        "steep": 0.0,
+        "resolution": 64
+      },
+      "details": [
+        {
+          "id": "clip02",
+          "score": 0.42444146993848436,
+          "onset": 0.9555114450274363,
+          "envelope": 0.280026156244248,
+          "spectrum": 0.4814025520343956,
+          "centroid": 0.040631050524365636,
+          "residual": 0.023397779863394485,
+          "stability": 0.1745858362590041
+        },
+        {
+          "id": "clip03",
+          "score": 0.37606201230664593,
+          "onset": 0.578077850775158,
+          "envelope": 0.23510096994090668,
+          "spectrum": 0.6204805817380937,
+          "centroid": 0.017729841645568647,
+          "residual": 0.09877976810924431,
+          "stability": 0.0846074449627915
+        },
+        {
+          "id": "clip10",
+          "score": 0.5371889871998056,
+          "onset": 1.6094379124341005,
+          "envelope": 0.3264905987407703,
+          "spectrum": 0.38378122381806734,
+          "centroid": 0.06588400514203392,
+          "residual": 0.02146648741253785,
+          "stability": 0.1379466774963859
+        },
+        {
+          "id": "clip11",
+          "score": 0.5503628665986404,
+          "onset": 1.192138346678933,
+          "envelope": 0.19123785048213693,
+          "spectrum": 0.8371731630781888,
+          "centroid": 0.019968678302919388,
+          "residual": 0.029519141221889544,
+          "stability": 0.11683976395905711
+        }
+      ]
+    }
+  ],
+  "test_baseline_details": [
+    {
+      "id": "clip04",
+      "score": 0.36562703699346,
+      "onset": 1.1102230246251565e-16,
+      "envelope": 0.22982032144990036,
+      "spectrum": 0.9461283746601629,
+      "centroid": 0.0509670356134703,
+      "residual": 0.015051103202588224,
+      "stability": 0.24143877241859943
+    },
+    {
+      "id": "clip05",
+      "score": 0.5658361036211953,
+      "onset": 0.950976289862045,
+      "envelope": 0.2739116680137024,
+      "spectrum": 0.9396554509585585,
+      "centroid": 0.06541351974758924,
+      "residual": 0.1747993595818298,
+      "stability": 0.07486652552529316
+    },
+    {
+      "id": "clip12",
+      "score": 0.7756049893228164,
+      "onset": 2.1972245773362196,
+      "envelope": 0.5598426554255996,
+      "spectrum": 0.5461520332236536,
+      "centroid": 0.038689758027819834,
+      "residual": 0.021377384151533785,
+      "stability": 0.35842027223905765
+    },
+    {
+      "id": "clip13",
+      "score": 0.4910915474895838,
+      "onset": 0.3184537311185346,
+      "envelope": 0.21269860691276365,
+      "spectrum": 1.1584147892728975,
+      "centroid": 0.06234624122204948,
+      "residual": 0.1554632626687682,
+      "stability": 0.11743125244605543
+    }
+  ],
+  "test_candidate_details": [
+    {
+      "id": "clip04",
+      "score": 0.24188546535498387,
+      "onset": 0.08701137698962981,
+      "envelope": 0.20710324388577614,
+      "spectrum": 0.5150473409542881,
+      "centroid": 0.023375476419444152,
+      "residual": 0.01344173622214324,
+      "stability": 0.1979666512096313
+    },
+    {
+      "id": "clip05",
+      "score": 0.5227579537733599,
+      "onset": 0.950976289862045,
+      "envelope": 0.26820003428710204,
+      "spectrum": 0.8148715823889473,
+      "centroid": 0.0203801652633211,
+      "residual": 0.18099007683703733,
+      "stability": 0.07251920297841788
+    },
+    {
+      "id": "clip12",
+      "score": 0.6985066701105657,
+      "onset": 2.1972245773362196,
+      "envelope": 0.5129611792133262,
+      "spectrum": 0.3500023762617868,
+      "centroid": 0.03787846200854166,
+      "residual": 0.021526369532718404,
+      "stability": 0.27224564060861384
+    },
+    {
+      "id": "clip13",
+      "score": 0.46083354872702326,
+      "onset": 0.4855078157817008,
+      "envelope": 0.2006901794856679,
+      "spectrum": 0.9679696335517315,
+      "centroid": 0.017451917830516042,
+      "residual": 0.15724997680836472,
+      "stability": 0.12839480786756963
+    }
+  ],
+  "clips": [
+    {
+      "id": "clip04",
+      "note": "G3",
+      "f0": 393.2096,
+      "layer": 1
+    },
+    {
+      "id": "clip05",
+      "note": "G3",
+      "f0": 393.0268,
+      "layer": 3
+    },
+    {
+      "id": "clip12",
+      "note": "A4",
+      "f0": 882.4664,
+      "layer": 1
+    },
+    {
+      "id": "clip13",
+      "note": "A4",
+      "f0": 883.4533,
+      "layer": 3
+    }
+  ]
+}
