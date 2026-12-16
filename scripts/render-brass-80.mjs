@@ -2,7 +2,10 @@ import {simulate} from '../experiments/trumpet-engine-80.mjs';
 import {readFileSync,writeFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 const zero=simulate({pressure:0,stretch:0,seconds:.02});
-assert.equal(zero.diagnostics.peakPressure,0);assert.equal(zero.diagnostics.maxDisplacement,0);
+// Absolute tolerances account for floating-point cancellation in spring forces.
+assert(Number.isFinite(zero.diagnostics.peakPressure)&&zero.diagnostics.peakPressure<1e-8,'unforced pressure exceeds 10 nPa');
+assert(Number.isFinite(zero.diagnostics.maxDisplacement)&&zero.diagnostics.maxDisplacement<1e-12,'unforced displacement exceeds 1 pm');
+console.log('Unforced equilibrium:',JSON.stringify(zero.diagnostics));
 const {cases,folder}=JSON.parse(readFileSync(process.argv[2],'utf8')),results=[];
 for(const c of cases){
  try{
