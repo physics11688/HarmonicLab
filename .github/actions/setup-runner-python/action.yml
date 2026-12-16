@@ -1,0 +1,36 @@
+name: Prepare Python on Windows runner
+description: Use official Python toolcache action with portable NuGet fallback
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      id: python
+      continue-on-error: true
+      env:
+        PSExecutionPolicyPreference: Bypass
+      with:
+        python-version: '3.12'
+    - name: Install portable Python if setup action failed
+      if: steps.python.outcome == 'failure'
+      shell: pwsh
+      run: |
+        $ErrorActionPreference = 'Stop'
+        $root = Join-Path $env:RUNNER_TEMP 'harmoniclab-python-3.12.10'
+        $zip = Join-Path $env:RUNNER_TEMP 'harmoniclab-python-3.12.10.zip'
+        if (Test-Path $root) { Remove-Item -Recurse -Force $root }
+        Invoke-WebRequest -Uri 'https://api.nuget.org/v3-flatcontainer/python/3.12.10/python.3.12.10.nupkg' -OutFile $zip
+        Expand-Archive -Path $zip -DestinationPath $root -Force
+        $tools = Join-Path $root 'tools'
+        $python = Join-Path $tools 'python.exe'
+        & $python --version
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        & $python -m ensurepip --upgrade
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        $tools | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+        (Join-Path $tools 'Scripts') | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+    - name: Verify Python and pip
+      shell: pwsh
+      run: |
+        python --version
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        python -m pip --version

@@ -1,9 +1,5 @@
 name: Separate embedded local audio
 on:
-  push:
-    branches: [dev-synthesis]
-    paths:
-      - 'scripts/separate-audio.py'
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,41 +9,29 @@ concurrency:
 jobs:
   migrate:
     if: github.ref == 'refs/heads/dev-synthesis'
-    runs-on: self-hosted
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 45
     defaults:
       run:
-        shell: bash
+        shell: pwsh
     steps:
       - uses: actions/checkout@v4
         with:
           ref: dev-synthesis
-      - uses: actions/setup-python@v5
-        env:
-          PSExecutionPolicyPreference: Bypass
-        with:
-          python-version: '3.12'
+      - uses: ./.github/actions/setup-runner-python
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: python scripts/separate-audio.py
       - name: Check JavaScript syntax
-        run: |
-          python - <<'PY'
-          import re, pathlib, subprocess, tempfile
-          html=pathlib.Path('index.html').read_text()
-          for code in re.findall(r'<script\b[^>]*>(.*?)</script>',html,re.S|re.I):
-              with tempfile.NamedTemporaryFile(suffix='.js',mode='w') as f:
-                  f.write(code);f.flush()
-                  subprocess.run(['node','--check',f.name],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
-          print('Script syntax OK')
-          PY
+        run: python scripts/check-html-syntax.py
       - name: Commit migration
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add index.html audio/local
-          if git diff --cached --quiet; then exit 0; fi
-          git diff --cached --quiet && exit 0
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          if ($LASTEXITCODE -ne 1) { exit $LASTEXITCODE }
           git commit -m "Separate local WAV assets from HTML"
           git push origin HEAD:dev-synthesis

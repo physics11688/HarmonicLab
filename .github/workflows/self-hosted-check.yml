@@ -8,21 +8,14 @@ permissions:
   contents: read
 jobs:
   check:
-    runs-on: self-hosted
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 25
     defaults:
       run:
-        shell: bash
+        shell: pwsh
     steps:
       - uses: actions/checkout@v4
-      - name: Diagnose Windows PowerShell policy
-        if: runner.os == 'Windows'
-        run: powershell.exe -NoProfile -NonInteractive -Command 'Get-ExecutionPolicy -List'
-      - uses: actions/setup-python@v5
-        env:
-          PSExecutionPolicyPreference: Bypass
-        with:
-          python-version: '3.12'
+      - uses: ./.github/actions/setup-runner-python
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -33,6 +26,6 @@ jobs:
           node --version
           ffmpeg -version
           node scripts/test-articulation-71.mjs
-      - run: npm install --no-save playwright
-      - run: npx playwright install chromium
+      - run: npm.cmd install --no-save playwright
+      - run: npx.cmd playwright install chromium
       - run: node scripts/test-articulation-browser.mjs

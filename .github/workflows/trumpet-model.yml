@@ -1,26 +1,19 @@
 name: Trumpet spectral model 6.9
 on:
-  push:
-    branches: [dev-synthesis]
-    paths: ['scripts/build-trumpet-model.py','experiments/trumpet-engine.mjs']
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   model:
     if: github.ref == 'refs/heads/dev-synthesis'
-    runs-on: self-hosted
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 45
     defaults:
       run:
-        shell: bash
+        shell: pwsh
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        env:
-          PSExecutionPolicyPreference: Bypass
-        with:
-          python-version: '3.12'
+      - uses: ./.github/actions/setup-runner-python
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -33,5 +26,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add experiments/trumpet-model.json
-          git diff --cached --quiet || git commit -m "Build and verify measured trumpet spectral model"
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          if ($LASTEXITCODE -ne 1) { exit $LASTEXITCODE }
+          git commit -m "Build and verify measured trumpet spectral model"
           git push origin HEAD:dev-synthesis

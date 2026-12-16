@@ -1,38 +1,33 @@
 name: 7.0 spectral stability experiment
 on:
-  push:
-    branches: [dev-synthesis]
-    paths: ['scripts/integrate-stability.py','experiments/trumpet-engine.mjs','scripts/test-stability.mjs','scripts/test-stability-browser.mjs']
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   test:
     if: github.ref == 'refs/heads/dev-synthesis'
-    runs-on: self-hosted
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 45
     defaults:
       run:
-        shell: bash
+        shell: pwsh
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        env:
-          PSExecutionPolicyPreference: Bypass
-        with:
-          python-version: '3.12'
+      - uses: ./.github/actions/setup-runner-python
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: python scripts/integrate-stability.py
       - run: node scripts/test-stability.mjs
-      - run: npm install --no-save playwright
-      - run: npx playwright install chromium
+      - run: npm.cmd install --no-save playwright
+      - run: npx.cmd playwright install chromium
       - run: node scripts/test-stability-browser.mjs
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add index.html RESEARCH.md
-          git diff --cached --quiet && exit 0
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          if ($LASTEXITCODE -ne 1) { exit $LASTEXITCODE }
           git commit -m "Integrate tested spectral stability control"
           git push origin HEAD:dev-synthesis
