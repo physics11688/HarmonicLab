@@ -1,0 +1,154 @@
+{
+  "source": "HarmonicLab 8.2",
+  "upstream": "groupmm/libdamp@41b93a6fac2cef870d2d727c2b3afea700c0bdd5",
+  "train": [
+    "length-2",
+    "periph2-center25",
+    "damp3-a6"
+  ],
+  "held_out": "periph4-center25",
+  "models": {
+    "pulse": {
+      "seconds": 2.0875427760000065,
+      "parameters": 740,
+      "training_loss": [
+        1.058784008026123,
+        0.8377330899238586,
+        0.7472014427185059,
+        0.6925177574157715,
+        0.6474854946136475,
+        0.6068012118339539,
+        0.5705557465553284,
+        0.5382107496261597,
+        0.5098039507865906,
+        0.4871048927307129,
+        0.4729103147983551
+      ],
+      "notes": {
+        "length-2": {
+          "reference": {
+            "rms": 0.06006330996751785,
+            "centroid_hz": 917.6574913121907,
+            "high_band_fraction": 0.1003048856620148
+          },
+          "synth": {
+            "rms": 0.05511850863695145,
+            "centroid_hz": 569.8062813992485,
+            "high_band_fraction": 0.014563886443198134
+          },
+          "multires_spectral_loss": 0.5213276743888855
+        },
+        "periph2-center25": {
+          "reference": {
+            "rms": 0.060071736574172974,
+            "centroid_hz": 788.5812682995245,
+            "high_band_fraction": 0.03782884441593716
+          },
+          "synth": {
+            "rms": 0.05502243712544441,
+            "centroid_hz": 567.7862137857478,
+            "high_band_fraction": 0.014136246561892137
+          },
+          "multires_spectral_loss": 0.37896475195884705
+        },
+        "damp3-a6": {
+          "reference": {
+            "rms": 0.06006301939487457,
+            "centroid_hz": 644.28488510534,
+            "high_band_fraction": 0.008129729571739502
+          },
+          "synth": {
+            "rms": 0.05388561636209488,
+            "centroid_hz": 558.7414466914151,
+            "high_band_fraction": 0.020414810613841844
+          },
+          "multires_spectral_loss": 0.5181421637535095
+        },
+        "periph4-center25": {
+          "reference": {
+            "rms": 0.06005323305726051,
+            "centroid_hz": 416.07724548575527,
+            "high_band_fraction": 5.289880028768876e-07
+          },
+          "synth": {
+            "rms": 0.05606140196323395,
+            "centroid_hz": 674.8511700657795,
+            "high_band_fraction": 0.02622302689889319
+          },
+          "multires_spectral_loss": 1.2841631174087524
+        }
+      }
+    },
+    "wave": {
+      "seconds": 2.114092330999995,
+      "parameters": 740,
+      "training_loss": [
+        0.6996387839317322,
+        0.5495595335960388,
+        0.5103767514228821,
+        0.4899572432041168,
+        0.47612038254737854,
+        0.4637254476547241,
+        0.44941940903663635,
+        0.43885838985443115,
+        0.4306490123271942,
+        0.4239955246448517,
+        0.41918936371803284
+      ],
+      "notes": {
+        "length-2": {
+          "reference": {
+            "rms": 0.06006330996751785,
+            "centroid_hz": 917.6574913121907,
+            "high_band_fraction": 0.1003048856620148
+          },
+          "synth": {
+            "rms": 0.05623750761151314,
+            "centroid_hz": 600.943784925322,
+            "high_band_fraction": 0.015095044029661836
+          },
+          "multires_spectral_loss": 0.4323287308216095
+        },
+        "periph2-center25": {
+          "reference": {
+            "rms": 0.060071736574172974,
+            "centroid_hz": 788.5812682995245,
+            "high_band_fraction": 0.03782884441593716
+          },
+          "synth": {
+            "rms": 0.05622623488306999,
+            "centroid_hz": 608.8336302184317,
+            "high_band_fraction": 0.01606015017370238
+          },
+          "multires_spectral_loss": 0.3805674612522125
+        },
+        "damp3-a6": {
+          "reference": {
+            "rms": 0.06006301939487457,
+            "centroid_hz": 644.28488510534,
+            "high_band_fraction": 0.008129729571739502
+          },
+          "synth": {
+            "rms": 0.05619826167821884,
+            "centroid_hz": 582.3859717627028,
+            "high_band_fraction": 0.015835640258844565
+          },
+          "multires_spectral_loss": 0.44583919644355774
+        },
+        "periph4-center25": {
+          "reference": {
+            "rms": 0.06005323305726051,
+            "centroid_hz": 416.07724548575527,
+            "high_band_fraction": 5.289880028768876e-07
+          },
+          "synth": {
+            "rms": 0.05611777305603027,
+            "centroid_hz": 498.47761089117006,
+            "high_band_fraction": 0.0018538933495519595
+          },
+          "multires_spectral_loss": 0.7251496315002441
+        }
+      }
+    }
+  }
+}
