@@ -33,13 +33,19 @@ jobs:
       - run: npx.cmd playwright install chromium
       - run: node scripts/test-articulation-browser.mjs
       - run: node scripts/test-brass-study-page.mjs
-      - run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add experiments/brass-72
-          git diff --cached --quiet
+      - name: Save verified listening samples and results
+        run: |
+          $workspace = (Resolve-Path $env:GITHUB_WORKSPACE).Path.Replace('\','/')
+          function Invoke-RepoGit {
+            & git -c "safe.directory=$workspace" @args
+            if ($LASTEXITCODE -ne 0) { throw "git command failed (exit $LASTEXITCODE)" }
+          }
+          Invoke-RepoGit rev-parse --show-toplevel
+          Invoke-RepoGit config --local user.name 'github-actions[bot]'
+          Invoke-RepoGit config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          Invoke-RepoGit add -- experiments/brass-72
+          & git -c "safe.directory=$workspace" diff --cached --quiet
           if ($LASTEXITCODE -eq 0) { exit 0 }
           if ($LASTEXITCODE -ne 1) { exit $LASTEXITCODE }
-          git commit -m "Record 20 adaptive brass experiments and independent A/B audio"
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          git push origin HEAD:dev-synthesis
+          Invoke-RepoGit commit -m "Record 20 adaptive brass experiments and independent A/B audio"
+          Invoke-RepoGit push origin HEAD:dev-synthesis
