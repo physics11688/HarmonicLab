@@ -1,0 +1,83 @@
+name: 8.2 hyperelastic lip FEM and fluid work
+on:
+  push:
+    branches: [dev-synthesis]
+    paths: ['scripts/brass-study-82.py','scripts/render-brass-82.mjs','experiments/trumpet-engine-82.mjs','scripts/test-brass-study-82.mjs','.github/workflows/brass-study-82.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: brass-study-82
+  cancel-in-progress: false
+jobs:
+  simulate:
+    if: github.ref == 'refs/heads/dev-synthesis'
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2]
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-runner-python
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install numpy scipy
+      - run: node --check experiments/trumpet-engine-82.mjs
+      - run: python -m py_compile scripts/brass-study-82.py
+      - run: python scripts/brass-study-82.py ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brass-82-shard-${{ matrix.shard }}
+          path: experiments/brass-82/shard-${{ matrix.shard }}/
+          if-no-files-found: error
+  publish:
+    needs: simulate
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 40
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-runner-python
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          name: brass-82-shard-0
+          path: experiments/brass-82/shard-0
+      - uses: actions/download-artifact@v4
+        with:
+          name: brass-82-shard-1
+          path: experiments/brass-82/shard-1
+      - uses: actions/download-artifact@v4
+        with:
+          name: brass-82-shard-2
+          path: experiments/brass-82/shard-2
+      - run: python scripts/brass-study-82.py aggregate
+      - run: npm.cmd install --no-save playwright
+      - run: npx.cmd playwright install chromium
+      - run: node scripts/test-brass-study-82.mjs
+      - name: Save aggregate once
+        run: |
+          $workspace = (Resolve-Path $env:GITHUB_WORKSPACE).Path.Replace('\','/')
+          function Invoke-RepoGit {
+            & git -c "safe.directory=$workspace" @args
+            if ($LASTEXITCODE -ne 0) { throw "git command failed (exit $LASTEXITCODE)" }
+          }
+          Invoke-RepoGit config --local user.name 'github-actions[bot]'
+          Invoke-RepoGit config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          Invoke-RepoGit add -- experiments/brass-82
+          & git -c "safe.directory=$workspace" diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          if ($LASTEXITCODE -ne 1) { exit $LASTEXITCODE }
+          Invoke-RepoGit commit -m "Save 8.2 hyperelastic lip FEM results"
+          Invoke-RepoGit push origin HEAD:dev-synthesis
