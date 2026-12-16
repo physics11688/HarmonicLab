@@ -1,0 +1,60 @@
+name: Reference 01 real trumpet and OpenWInD
+on:
+  push:
+    branches: [experiment-reference-01]
+    paths: ['scripts/reference-real-01.py','scripts/reference-bore-01.py','.github/workflows/reference-01.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  real:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install remotezip requests "git+https://github.com/groupmm/libdamp.git@41b93a6fac2cef870d2d727c2b3afea700c0bdd5"
+      - run: python scripts/reference-real-01.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: real-reference
+          path: experiments/reference-01/
+  bore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install openwind==0.12.4
+      - run: python scripts/reference-bore-01.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bore-reference
+          path: experiments/reference-01/
+  publish:
+    if: always() && (needs.real.result == 'success' || needs.bore.result == 'success')
+    needs: [real,bore]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        if: needs.real.result == 'success'
+        with:
+          name: real-reference
+          path: experiments/reference-01/
+      - uses: actions/download-artifact@v4
+        if: needs.bore.result == 'success'
+        with:
+          name: bore-reference
+          path: experiments/reference-01/
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add experiments/reference-01
+          git diff --cached --quiet || git commit -m "Save Reference 01 independent benchmarks"
+          git push origin HEAD:experiment-reference-01
