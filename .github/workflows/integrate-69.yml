@@ -2,21 +2,34 @@ name: Integrate 6.9 and browser smoke test
 on:
   push:
     branches: [dev-synthesis]
-    paths: ['scripts/integrate-69.py','.github/workflows/integrate-69.yml','scripts/test-integrated-69.mjs']
+    paths: ['scripts/integrate-69.py','scripts/test-integrated-69.mjs']
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
   test:
-    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/dev-synthesis'
+    runs-on: self-hosted
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/integrate-69.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/integrate-69.py
       - run: npm install --no-save playwright
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install chromium
       - run: node scripts/test-integrated-69.mjs
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add index.html
+          git diff --cached --quiet && exit 0
           git commit -m "Integrate measured trumpet model into main UI"
           git push origin HEAD:dev-synthesis
