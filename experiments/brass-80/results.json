@@ -1,0 +1,1030 @@
+{
+  "status": "complete",
+  "cases": [
+    {
+      "id": "e18000-f250-s0",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 18000,
+        "foundation": 250,
+        "stretch": 0
+      },
+      "diagnostics": {
+        "maxContinuity": 2.1626411844640514e-19,
+        "contacts": 0,
+        "maxDisplacement": 0.005177083450809334,
+        "maxVelocity": 3.010936426078021,
+        "peakPressure": 279.8753656940062,
+        "minGap": 0.00016894735829998405,
+        "regularizedFraction": 0,
+        "elasticEnergy": 2.7826127335378116e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": null,
+        "correlation": null,
+        "centroid": 1957.648556350312,
+        "harmonics_db": [],
+        "sustain_rms": 3.0463375806013165e-11,
+        "attack_ms": 0.0,
+        "drift_cents": null,
+        "high_band_fraction": 0.6466165440732462
+      },
+      "flow": {
+        "aperture_ac_rms": 0.0,
+        "swept_ac_rms": 6.285982429565761e-17,
+        "mean_aperture": 0.006010818295180798
+      }
+    },
+    {
+      "id": "e18000-f250-s6",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 18000,
+        "foundation": 250,
+        "stretch": 0.06
+      },
+      "diagnostics": {
+        "maxContinuity": 2.166969345863469e-19,
+        "contacts": 314,
+        "maxDisplacement": 0.0053895945187982675,
+        "maxVelocity": 2.778352139459376,
+        "peakPressure": 707.7076912039242,
+        "minGap": -1.694553087680372e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 6.77141030003449e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 408.145839751704,
+        "correlation": 0.9999843793212043,
+        "centroid": 407.6064020528948,
+        "harmonics_db": [
+          -0.015596102971667494,
+          -95.4081993486896,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 0.0022552836636781553,
+        "attack_ms": 0.0,
+        "drift_cents": -0.008417302820931586,
+        "high_band_fraction": 5.702499167992297e-13
+      },
+      "flow": {
+        "aperture_ac_rms": 7.208018185905245e-09,
+        "swept_ac_rms": 4.782831669118944e-10,
+        "mean_aperture": 0.0053428257006561146
+      }
+    },
+    {
+      "id": "e18000-f400-s0",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 18000,
+        "foundation": 400,
+        "stretch": 0
+      },
+      "diagnostics": {
+        "maxContinuity": 2.1660429551058038e-19,
+        "contacts": 0,
+        "maxDisplacement": 0.005234906501266362,
+        "maxVelocity": 2.59706892207871,
+        "peakPressure": 466.9066676357364,
+        "minGap": 0.00016894735829998405,
+        "regularizedFraction": 0,
+        "elasticEnergy": 2.4318139796381312e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 177.31995864481033,
+        "correlation": 0.9999755742366264,
+        "centroid": 175.38699750294833,
+        "harmonics_db": [
+          -0.07995575707407358,
+          -69.48488010944894,
+          -87.30321054306452,
+          -97.41126946270492,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 6.952273403133472e-06,
+        "attack_ms": 0.0,
+        "drift_cents": null,
+        "high_band_fraction": 4.836402254225685e-12
+      },
+      "flow": {
+        "aperture_ac_rms": 3.502200577877698e-10,
+        "swept_ac_rms": 1.0493944664436547e-11,
+        "mean_aperture": 0.0063095348132601765
+      }
+    },
+    {
+      "id": "e18000-f400-s6",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 18000,
+        "foundation": 400,
+        "stretch": 0.06
+      },
+      "diagnostics": {
+        "maxContinuity": 2.1659928580207012e-19,
+        "contacts": 0,
+        "maxDisplacement": 0.0050383693799868606,
+        "maxVelocity": 2.791315984327419,
+        "peakPressure": 572.072576560758,
+        "minGap": 0.00016894735829998405,
+        "regularizedFraction": 0,
+        "elasticEnergy": 8.417951139604543e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": null,
+        "correlation": null,
+        "centroid": 187.941449303817,
+        "harmonics_db": [],
+        "sustain_rms": 5.801777776544554e-09,
+        "attack_ms": 0.0,
+        "drift_cents": null,
+        "high_band_fraction": 6.528938112363807e-05
+      },
+      "flow": {
+        "aperture_ac_rms": 0.0,
+        "swept_ac_rms": 1.3945132060342505e-14,
+        "mean_aperture": 0.005967654753476381
+      }
+    },
+    {
+      "id": "e30000-f250-s0",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 30000,
+        "foundation": 250,
+        "stretch": 0
+      },
+      "diagnostics": {
+        "maxContinuity": 1.0836727768934705e-19,
+        "contacts": 452,
+        "maxDisplacement": 0.00488668245755063,
+        "maxVelocity": 3.2079848067203094,
+        "peakPressure": 277.9052168595138,
+        "minGap": -3.6245839734349787e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 8.787486121733233e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 362.72680904569324,
+        "correlation": 0.9999454075280156,
+        "centroid": 332.93581617792944,
+        "harmonics_db": [
+          -0.5088060166856726,
+          -79.01034226085375,
+          -81.0011270815562,
+          -82.85078613809576,
+          -83.53195061742016,
+          -82.79223721249339,
+          -87.85246576794626,
+          -97.42845041069081,
+          -92.90283152781879,
+          -98.22919466640755,
+          -96.89555387647921,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 8.85270570693162e-08,
+        "attack_ms": 0.0,
+        "drift_cents": null,
+        "high_band_fraction": 9.302836070262422e-08
+      },
+      "flow": {
+        "aperture_ac_rms": 0.0,
+        "swept_ac_rms": 1.8143044601606313e-14,
+        "mean_aperture": 0.0031303763389587402
+      }
+    },
+    {
+      "id": "e30000-f250-s6",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 30000,
+        "foundation": 250,
+        "stretch": 0.06
+      },
+      "diagnostics": {
+        "maxContinuity": 1.0819212219463895e-19,
+        "contacts": 1382,
+        "maxDisplacement": 0.004505408038113547,
+        "maxVelocity": 3.267122680368117,
+        "peakPressure": 474.1775985258167,
+        "minGap": -2.5768787225952867e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 0.0001406007768284563
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 364.37364128462144,
+        "correlation": 0.996902590662369,
+        "centroid": 361.24099867695764,
+        "harmonics_db": [
+          -0.21271017306347656,
+          -78.65277813155927,
+          -82.91986085512634,
+          -92.0449742987533,
+          -87.95898811264478,
+          -93.76820956907706,
+          -91.98253710523139,
+          -96.32793579263475,
+          -96.90332606054292,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 1.5370083590071087e-07,
+        "attack_ms": 0.0,
+        "drift_cents": null,
+        "high_band_fraction": 1.913564227038861e-08
+      },
+      "flow": {
+        "aperture_ac_rms": 0.0,
+        "swept_ac_rms": 4.0255749044295656e-14,
+        "mean_aperture": 0.0026838805060833693
+      }
+    },
+    {
+      "id": "e30000-f400-s0",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 30000,
+        "foundation": 400,
+        "stretch": 0
+      },
+      "diagnostics": {
+        "maxContinuity": 2.168404344971009e-19,
+        "contacts": 0,
+        "maxDisplacement": 0.005876186135609811,
+        "maxVelocity": 8.294257746381126,
+        "peakPressure": 4289.776165550451,
+        "minGap": 4.863528177820388e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 3.691880580818081e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": null,
+        "correlation": null,
+        "centroid": 846.879499833988,
+        "harmonics_db": [],
+        "sustain_rms": 136.56139290999863,
+        "attack_ms": 130.0,
+        "drift_cents": null,
+        "high_band_fraction": 0.035497452509863574
+      },
+      "flow": {
+        "aperture_ac_rms": 0.0004735546919238546,
+        "swept_ac_rms": 7.474598247015395e-05,
+        "mean_aperture": 0.0030921222128570125
+      }
+    },
+    {
+      "id": "e30000-f400-s6",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 30000,
+        "foundation": 400,
+        "stretch": 0.06
+      },
+      "diagnostics": {
+        "maxContinuity": 1.0822169390153772e-19,
+        "contacts": 886,
+        "maxDisplacement": 0.004027527907748212,
+        "maxVelocity": 3.4070757858116716,
+        "peakPressure": 280.9096885648024,
+        "minGap": -1.7288009346568726e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 0.00011320705824680118
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 380.91544645013465,
+        "correlation": 0.9958605683891582,
+        "centroid": 381.00503397863264,
+        "harmonics_db": [
+          -0.03167591404458334,
+          -33.72971414338897,
+          -77.37342329260643,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 0.23468055216381514,
+        "attack_ms": 0.0,
+        "drift_cents": 0.614568120158841,
+        "high_band_fraction": 1.615851853642263e-14
+      },
+      "flow": {
+        "aperture_ac_rms": 4.10865504528386e-07,
+        "swept_ac_rms": 1.1051190157588246e-07,
+        "mean_aperture": 0.002417183536750532
+      }
+    },
+    {
+      "id": "e60000-f250-s0",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 60000,
+        "foundation": 250,
+        "stretch": 0
+      },
+      "diagnostics": {
+        "maxContinuity": 1.061967557620079e-19,
+        "contacts": 1342,
+        "maxDisplacement": 0.003434361070112327,
+        "maxVelocity": 3.8247337903571172,
+        "peakPressure": 507.01286984830114,
+        "minGap": -3.8534254000435824e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 0.00011099054685668857
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 271.636447941061,
+        "correlation": 0.9768904390497578,
+        "centroid": 270.81626929717856,
+        "harmonics_db": [
+          -0.02776402987232968,
+          -67.49829353857317,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 0.002365164973180506,
+        "attack_ms": 0.0,
+        "drift_cents": -8.016013089883577,
+        "high_band_fraction": 1.814958126636339e-13
+      },
+      "flow": {
+        "aperture_ac_rms": 2.3230691575006737e-08,
+        "swept_ac_rms": 1.7521703637844544e-09,
+        "mean_aperture": 0.0020043399070548023
+      }
+    },
+    {
+      "id": "e60000-f250-s6",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 60000,
+        "foundation": 250,
+        "stretch": 0.06
+      },
+      "diagnostics": {
+        "maxContinuity": 5.404650134640018e-20,
+        "contacts": 2732,
+        "maxDisplacement": 0.0029799120630204625,
+        "maxVelocity": 4.296609557195955,
+        "peakPressure": 307.1735009446602,
+        "minGap": -5.8999493164727306e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 0.00022206432037403005
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 281.0811080538453,
+        "correlation": 0.9999454911355409,
+        "centroid": 280.8825310343142,
+        "harmonics_db": [
+          -0.0225094423502052,
+          -83.91993536208135,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 8.714319676082437e-05,
+        "attack_ms": 0.0,
+        "drift_cents": 0.1551267332276276,
+        "high_band_fraction": 1.1587808121629983e-12
+      },
+      "flow": {
+        "aperture_ac_rms": 6.519098011077519e-10,
+        "swept_ac_rms": 7.870600247416557e-11,
+        "mean_aperture": 0.0017566172376704075
+      }
+    },
+    {
+      "id": "e60000-f400-s0",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 60000,
+        "foundation": 400,
+        "stretch": 0
+      },
+      "diagnostics": {
+        "maxContinuity": 5.40943033385178e-20,
+        "contacts": 172,
+        "maxDisplacement": 0.003565347890052353,
+        "maxVelocity": 4.325648168763142,
+        "peakPressure": 336.10224513051526,
+        "minGap": -5.976817959709796e-07,
+        "regularizedFraction": 0,
+        "elasticEnergy": 7.27095661213811e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 324.1879544224085,
+        "correlation": 0.9999964992578751,
+        "centroid": 324.1644303068688,
+        "harmonics_db": [
+          -0.0006025191161559368,
+          -50.61179622012956,
+          -97.37907097984431,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 0.6575203948728575,
+        "attack_ms": 0.0,
+        "drift_cents": 0.0006376126852407992,
+        "high_band_fraction": 2.101077371578518e-15
+      },
+      "flow": {
+        "aperture_ac_rms": 1.4666237283479422e-06,
+        "swept_ac_rms": 2.1129243144301447e-07,
+        "mean_aperture": 0.0017227849522155508
+      }
+    },
+    {
+      "id": "e60000-f400-s6",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "E": 60000,
+        "foundation": 400,
+        "stretch": 0.06
+      },
+      "diagnostics": {
+        "maxContinuity": 5.412929966742093e-20,
+        "contacts": 1636,
+        "maxDisplacement": 0.0030471973177687633,
+        "maxVelocity": 4.417318925937504,
+        "peakPressure": 204.90192032175682,
+        "minGap": -3.6469214474175544e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 0.00022350309239885813
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 339.2955268594235,
+        "correlation": 0.9999923709208591,
+        "centroid": 331.3913522418123,
+        "harmonics_db": [
+          -0.14616670285596797,
+          -84.743501091098,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 4.8750184877704465e-06,
+        "attack_ms": 0.0,
+        "drift_cents": null,
+        "high_band_fraction": 1.909005170676979e-12
+      },
+      "flow": {
+        "aperture_ac_rms": 9.17463346043841e-12,
+        "swept_ac_rms": 7.04550818597826e-13,
+        "mean_aperture": 0.0014438290374528151
+      }
+    },
+    {
+      "id": "low-pressure",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "pressure": 4500
+      },
+      "diagnostics": {
+        "maxContinuity": 5.409761206096801e-20,
+        "contacts": 1186,
+        "maxDisplacement": 0.0032209597674509134,
+        "maxVelocity": 3.1668435197459446,
+        "peakPressure": 144.06634870646792,
+        "minGap": -1.3362942567041274e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 7.364926372777944e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": null,
+        "correlation": null,
+        "centroid": 74.16803048946066,
+        "harmonics_db": [],
+        "sustain_rms": 1.5522896697097504e-09,
+        "attack_ms": 0.0,
+        "drift_cents": null,
+        "high_band_fraction": 0.00014166805109080334
+      },
+      "flow": {
+        "aperture_ac_rms": 0.0,
+        "swept_ac_rms": 5.496112739645031e-15,
+        "mean_aperture": 0.0010443204082548618
+      }
+    },
+    {
+      "id": "high-pressure",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "pressure": 11000
+      },
+      "diagnostics": {
+        "maxContinuity": 2.1649922249442276e-19,
+        "contacts": 404,
+        "maxDisplacement": 0.005895663435201851,
+        "maxVelocity": 6.547176621411378,
+        "peakPressure": 2166.8181692133526,
+        "minGap": -1.6698946951711877e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 9.987038940130607e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 242.4211310130059,
+        "correlation": 0.9999971249832471,
+        "centroid": 241.62142623830755,
+        "harmonics_db": [
+          -0.030944632096021593,
+          -60.97089091662342,
+          -97.59490195588722,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 0.017317017888447833,
+        "attack_ms": 0.0,
+        "drift_cents": 0.053419706337102274,
+        "high_band_fraction": 9.241255815389367e-13
+      },
+      "flow": {
+        "aperture_ac_rms": 2.939822701547207e-07,
+        "swept_ac_rms": 1.2336049766361193e-08,
+        "mean_aperture": 0.0045126869935268555
+      }
+    },
+    {
+      "id": "short-channel",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "length": 0.002
+      },
+      "diagnostics": {
+        "maxContinuity": 1.9958213819679452e-19,
+        "contacts": 0,
+        "maxDisplacement": 0.005970772610571004,
+        "maxVelocity": 5.686129459455584,
+        "peakPressure": 907.3386454508108,
+        "minGap": 2.2247183136064777e-05,
+        "regularizedFraction": 0,
+        "elasticEnergy": 3.59314028839228e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 398.27903661548316,
+        "correlation": 0.9999717836296522,
+        "centroid": 395.65735451199845,
+        "harmonics_db": [
+          -0.06109134588294627,
+          -90.68500348522976,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 0.0002591912602576315,
+        "attack_ms": 0.0,
+        "drift_cents": -0.13660346381748273,
+        "high_band_fraction": 1.3848618238257204e-12
+      },
+      "flow": {
+        "aperture_ac_rms": 6.309963775338116e-10,
+        "swept_ac_rms": 2.886007331344194e-10,
+        "mean_aperture": 0.003390606297573497
+      }
+    },
+    {
+      "id": "long-channel",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "length": 0.005
+      },
+      "diagnostics": {
+        "maxContinuity": 1.0797105817593415e-19,
+        "contacts": 0,
+        "maxDisplacement": 0.0017609299615727895,
+        "maxVelocity": 1.1665634167448071,
+        "peakPressure": 76.9380725998598,
+        "minGap": 0.00014868815201466454,
+        "regularizedFraction": 0,
+        "elasticEnergy": 4.1222499113717674e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 118.04500910646107,
+        "correlation": 0.9775547476371971,
+        "centroid": 269.5057312980283,
+        "harmonics_db": [
+          -79.0918332693628,
+          -1.3318992066119262,
+          -5.795638783928522,
+          -73.05050843200078,
+          -94.95644099859635,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 0.0011529987721545555,
+        "attack_ms": 0.0,
+        "drift_cents": 25.267279433581205,
+        "high_band_fraction": 5.645400436403424e-15
+      },
+      "flow": {
+        "aperture_ac_rms": 1.3787367591671693e-08,
+        "swept_ac_rms": 1.1508798996527161e-09,
+        "mean_aperture": 0.0024860248295024375
+      }
+    },
+    {
+      "id": "symmetric",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "asymmetry": 1
+      },
+      "diagnostics": {
+        "maxContinuity": 1.0801037649845271e-19,
+        "contacts": 754,
+        "maxDisplacement": 0.004026428313582315,
+        "maxVelocity": 3.0672559684373804,
+        "peakPressure": 303.5664728797222,
+        "minGap": -9.111812047951599e-07,
+        "regularizedFraction": 0,
+        "elasticEnergy": 7.362398803741758e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 299.0366740038007,
+        "correlation": 0.9686403603817415,
+        "centroid": 290.88658417306846,
+        "harmonics_db": [
+          -0.23227811468293239,
+          -78.67781507433571,
+          -97.54192010930385,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 5.241652441454844e-07,
+        "attack_ms": 0.0,
+        "drift_cents": null,
+        "high_band_fraction": 2.4228627405465664e-10
+      },
+      "flow": {
+        "aperture_ac_rms": 0.0,
+        "swept_ac_rms": 1.8863656086201227e-12,
+        "mean_aperture": 0.002469470724463463
+      }
+    },
+    {
+      "id": "no-feedback",
+      "config": {
+        "rate": 96000,
+        "seconds": 0.5,
+        "feedback": false
+      },
+      "diagnostics": {
+        "maxContinuity": 1.0799156331844983e-19,
+        "contacts": 582,
+        "maxDisplacement": 0.004034422195380755,
+        "maxVelocity": 3.2965569954653593,
+        "peakPressure": 244.58147666428877,
+        "minGap": -1.6217188347442514e-06,
+        "regularizedFraction": 0,
+        "elasticEnergy": 7.358536122149821e-05
+      },
+      "nodes": 112,
+      "edges": 704,
+      "status": "no-sustained-tone",
+      "metrics": {
+        "hz": 348.84356750330244,
+        "correlation": 0.9999893651185947,
+        "centroid": 348.43476136619773,
+        "harmonics_db": [
+          -0.009380233007085535,
+          -64.81019705845411,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "sustain_rms": 0.0036082158773020553,
+        "attack_ms": 0.0,
+        "drift_cents": 0.0026779278065541456,
+        "high_band_fraction": 6.034751845780105e-14
+      },
+      "flow": {
+        "aperture_ac_rms": 0.0,
+        "swept_ac_rms": 1.1381222507562135e-14,
+        "mean_aperture": 0.0024745832197368145
+      }
+    }
+  ],
+  "clips": [],
+  "selected": [],
+  "limitations": "3-D spring lattice, projected strip flow with moving-wall continuity; not 3-D fluid CFD, FEM, calibrated soft tissue or measured geometry; approximate face traction and near-closure regularization; synthetic bore."
+}
