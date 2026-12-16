@@ -1,9 +1,9 @@
-import {chromium} from 'playwright';import {spawn} from 'node:child_process';import {readFileSync} from 'node:fs';
-const server=spawn(process.platform==='win32'?'python':'python3',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});let browser;
+import {chromium} from 'playwright';import {startTestServer} from './test-http-server.mjs';import {readFileSync} from 'node:fs';
+const server=await startTestServer();let browser;
 try{
  browser=await chromium.launch({headless:true});const page=await browser.newPage();const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.goto('http://127.0.0.1:8765/index.html');
+ await page.goto(server.url+'/index.html');
  await page.waitForFunction(()=>document.querySelector('#readyBadge').textContent==='準備OK',{},{timeout:90000});
  const result=await page.evaluate(async()=>{
   const out=[];
@@ -21,4 +21,4 @@ try{
  await page.waitForFunction(()=>document.querySelector('#readyBadge').textContent==='準備OK',{},{timeout:90000});
  if(await page.locator('#original').isDisabled())throw Error('Original disabled');
  if(errors.length)throw Error(errors.join('\n'));
-}finally{await browser?.close();server.kill()}
+}finally{await browser?.close();await server.close()}

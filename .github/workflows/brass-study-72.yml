@@ -2,7 +2,7 @@ name: 7.2 adaptive brass recording study
 on:
   push:
     branches: [dev-synthesis]
-    paths: ['scripts/brass-study-72.py','scripts/render-brass-72.mjs','.github/workflows/brass-study-72.yml']
+    paths: ['scripts/brass-study-72.py','scripts/render-brass-72.mjs','scripts/test-http-server.mjs','scripts/test-articulation-browser.mjs','scripts/test-brass-study-page.mjs','.github/workflows/brass-study-72.yml']
   workflow_dispatch:
 permissions:
   contents: write
