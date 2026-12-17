@@ -1,0 +1,41 @@
+name: PiAgent Brass 8.6 validation
+on:
+  push:
+    branches: ['piagent/20261217T114152Z-c6f962ac']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install in isolated virtual environment
+        run: |
+          python -m venv .piagent-venv
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\.piagent-venv\Scripts\python.exe -m pip install numpy scipy matplotlib
+      - name: Pipe unit tests
+        run: node scripts/test-distributed-bore-86.mjs
+      - name: Fit
+        run: .\.piagent-venv\Scripts\python.exe scripts/brass-study-86.py prepare
+      - name: Simulate shard 0
+        run: .\.piagent-venv\Scripts\python.exe scripts/brass-study-86.py 0
+      - name: Simulate shard 1
+        run: .\.piagent-venv\Scripts\python.exe scripts/brass-study-86.py 1
+      - name: Aggregate
+        run: .\.piagent-venv\Scripts\python.exe scripts/brass-study-86.py aggregate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: piagent-brass86-results
+          path: experiments/brass-86/
+          if-no-files-found: error
