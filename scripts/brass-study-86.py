@@ -69,7 +69,7 @@ def shard(k):
         work=Path(td);cs=cases[k::2];inp=work/'in.json';inp.write_text(json.dumps(dict(cases=cs,folder=work.as_posix())))
         subprocess.run(['node',str(ROOT/'scripts/render-brass-86.mjs'),str(inp)],check=True)
         for c,s in zip(cs,json.loads((work/'stats.json').read_text())):
-            id=c['id'];rate=c['config']['rate'];row=dict(c)
+            id=c['id'];rate=c['config']['rate'];row=dict(c,simulation_ms=s['simulation_ms'])
             if 'error' in s:row.update(status='unstable',error=s['error'])
             else:
                 sl=slice(int(.24*rate),int(.42*rate));p=b.read(work,id,'appliedPressure');u=b.read(work,id,'boreFlow');g=b.read(work,id,'gapHistory');rad=b.read(work,id,'radiated')
