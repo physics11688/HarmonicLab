@@ -1,0 +1,90 @@
+name: PiAgent HarmonicLab validation
+on:
+  push:
+    branches: ['piagent/**']
+permissions:
+  contents: read
+jobs:
+  validation:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Prepare baseline and candidate
+        shell: pwsh
+        run: |
+          $base = git merge-base HEAD origin/experiment-field-86
+          if ($LASTEXITCODE -ne 0 -or $base -notmatch '^[0-9a-f]{40}$') { throw 'Cannot identify baseline' }
+          $baseline = Join-Path $env:RUNNER_TEMP "piagent-baseline-$env:GITHUB_RUN_ID-$env:GITHUB_RUN_ATTEMPT"
+          git worktree add --detach $baseline $base
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          "PIAGENT_BASE=$base" >> $env:GITHUB_ENV
+          "PIAGENT_BASELINE=$baseline" >> $env:GITHUB_ENV
+          node scripts/test-distributed-bore-86.mjs
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Compare fixed 8.6 coupled lip and acoustic ladder simulations
+        shell: pwsh
+        run: |
+          @'
+          import {pathToFileURL} from 'node:url';
+          import path from 'node:path';
+          import fs from 'node:fs';
+          import crypto from 'node:crypto';
+          import {performance} from 'node:perf_hooks';
+          import assert from 'node:assert/strict';
+          const roots={baseline:process.env.PIAGENT_BASELINE,candidate:process.cwd()};
+          const engines={};
+          for(const k of Object.keys(roots)) engines[k]=(await import(pathToFileURL(path.join(roots[k],'experiments/trumpet-engine-86.mjs')).href)).simulate;
+          const cases=[];
+          for(const pressure of [3000,6000,9000]) for(const anechoic of [false,true]) cases.push({rate:96000,seconds:.5,pressure,length:.002,distributed:{dx:.005,lossScale:1,anechoic}});
+          cases.push({rate:192000,seconds:.5,pressure:9000,peripheral:2,central:.25,distributed:{dx:.0025,lossScale:1}});
+          const times={baseline:[],candidate:[]}, fingerprints={};
+          for(let rep=0;rep<6;rep++){
+            for(const name of (rep%2===0?['baseline','candidate']:['candidate','baseline'])){
+              let elapsed=0;const hashes=[];
+              for(const cfg of cases){
+                const t=performance.now();
+                const r=engines[name](structuredClone(cfg));
+                elapsed+=performance.now()-t;
+                const hash=crypto.createHash('sha256');
+                for(const key of ['pressure','appliedPressure','boreFlow','gapHistory','bellFlow','radiated']){
+                  const v=r[key];assert(ArrayBuffer.isView(v)&&v.length===Math.round(cfg.rate*cfg.seconds));
+                  assert(v.every(Number.isFinite));hash.update(Buffer.from(v.buffer,v.byteOffset,v.byteLength));
+                }
+                const e=r.diagnostics.boreEnergy;assert(e&&Object.values(e).every(Number.isFinite));
+                assert(Math.abs(e.residual)<1e-7*Math.max(Math.abs(e.work),1e-12));
+                assert(e.stored>=0&&e.loss>=0);
+                const diagnostics=JSON.stringify(r.diagnostics);
+                hash.update(diagnostics);hashes.push(hash.digest('hex'));
+              }
+              if(fingerprints[name])assert.deepEqual(hashes,fingerprints[name]);
+              fingerprints[name]=hashes;
+              if(rep)times[name].push(elapsed);
+            }
+          }
+          const median=v=>v.slice().sort((a,b)=>a-b)[2];
+          const b=median(times.baseline),c=median(times.candidate);
+          const matches=fingerprints.baseline.filter((x,i)=>x===fingerprints.candidate[i]).length;
+          const report={base_sha:process.env.PIAGENT_BASE,head_sha:process.env.GITHUB_SHA,cases:cases.length,baseline_ms:b,candidate_ms:c,speedup:b/c,identical:matches===cases.length,baseline_exact:cases.length,candidate_exact:matches,rounds_ms:times,runner:process.env.RUNNER_NAME,scope:'8.6 only: 3D tissue, strip fluid and 1D acoustic ladder; not a full 3D model'};
+          fs.writeFileSync('piagent-benchmark.json',JSON.stringify(report,null,2));
+          console.log('PIAGENT_METRICS '+JSON.stringify(report));
+          '@ | Set-Content -Encoding utf8 "$env:RUNNER_TEMP/piagent-harmonic-$env:GITHUB_RUN_ID.mjs"
+          node "$env:RUNNER_TEMP/piagent-harmonic-$env:GITHUB_RUN_ID.mjs"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piagent-benchmark
+          path: piagent-benchmark.json
+          if-no-files-found: error
+      - name: Cleanup
+        if: always()
+        shell: pwsh
+        run: |
+          if ($env:PIAGENT_BASELINE -and (Test-Path $env:PIAGENT_BASELINE)) {
+            git worktree remove --force $env:PIAGENT_BASELINE
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+          Remove-Item "$env:RUNNER_TEMP/piagent-harmonic-$env:GITHUB_RUN_ID.mjs" -ErrorAction SilentlyContinue
